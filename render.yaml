@@ -1,0 +1,14 @@
+# Render Blueprint: one free Node web service. Nuxt and Socket.IO share the
+# same HTTP server and the port Render provides in $PORT.
+services:
+  - type: web
+    name: playgames
+    runtime: node
+    plan: free
+    # Dev dependencies (Tailwind, TypeScript…) are needed for the build.
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: node .output/server/index.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

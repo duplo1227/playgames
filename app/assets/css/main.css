@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --color-paper: #fff7ec;
+  --color-paper-2: #fdeedb;
+  --color-ink: #2d241c;
+  --color-muted: #8b7b6b;
+  --color-line: #efdfca;
+  --color-brand: #ff6a3d;
+  --color-brand-dark: #e5532a;
+  --color-team-red: #e5484d;
+  --color-team-red-dark: #c4363b;
+  --color-team-blue: #2f74e0;
+  --color-team-blue-dark: #2360c2;
+  --color-neutral-card: #e7d8bb;
+  --color-assassin: #27211d;
+  --radius-card: 16px;
+  --shadow-soft: 0 1px 0 rgb(45 36 28 / 0.05), 0 10px 28px -12px rgb(45 36 28 / 0.25);
+  --shadow-pop: 0 2px 0 rgb(45 36 28 / 0.08), 0 18px 40px -14px rgb(45 36 28 / 0.35);
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+  background:
+    radial-gradient(900px 500px at 100% -10%, #ffe3cc 0%, transparent 60%),
+    radial-gradient(700px 500px at -10% 110%, #ffeccf 0%, transparent 60%),
+    var(--color-paper);
+  background-attachment: fixed;
+}
+
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-brand) 55%, transparent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
