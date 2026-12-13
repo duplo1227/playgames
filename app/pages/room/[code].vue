@@ -5,6 +5,7 @@ import { getClientGame, type GameApi } from '~/games'
 const route = useRoute()
 const code = computed(() => normalizeCode(route.params.code))
 const hub = useHub()
+const { push } = useToasts()
 const { room, connected } = hub
 
 type Stage = 'connecting' | 'need-name' | 'error' | 'in-room'
@@ -24,7 +25,11 @@ async function enter(name?: string) {
   joining.value = false
   if (res === 'ok') stage.value = 'in-room'
   else if (res === 'need-name') stage.value = 'need-name'
-  else {
+  else if (name && res !== 'Комната не найдена') {
+    // e.g. the nickname is taken by an online player: let them pick another.
+    push(res, 'error')
+    stage.value = 'need-name'
+  } else {
     error.value = res
     stage.value = 'error'
   }

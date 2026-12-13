@@ -37,6 +37,8 @@ export interface Room {
 }
 
 const id = () => randomBytes(9).toString('base64url')
+/** Key for comparing nicknames: trimmed, single-spaced, case-insensitive. */
+export const nameKey = (name: string) => name.replace(/\s+/g, ' ').trim().toLocaleLowerCase('ru')
 
 export class RoomManager {
   rooms = new Map<string, Room>()
@@ -122,8 +124,15 @@ export class RoomManager {
     return player
   }
 
+  findByName(room: Room, name: string, exceptId?: string): Player | undefined {
+    const key = nameKey(name)
+    return room.players.find((p) => p.id !== exceptId && nameKey(p.name) === key)
+  }
+
   /**
-   * Join with a session token (reconnect) or a nickname (new player).
+   * Join with a session token (reconnect) or a nickname.
+   * A nickname that matches an offline player reclaims that player's seat
+   * (lost session: another browser, private mode, cleared storage).
    * Returns the player and whether they are new to the room.
    */
   join(code: unknown, opts: { token?: unknown; name?: unknown }): { room: Room; player: Player; isNew: boolean } {
@@ -135,6 +144,11 @@ export class RoomManager {
     if (opts.name === undefined) throw new GameError('Нужно имя')
     const name = cleanName(opts.name)
     if (!name) throw new GameError('Имя должно быть от 2 до 20 символов')
+    const namesake = this.findByName(room, name)
+    if (namesake) {
+      if (namesake.sockets.size > 0) throw new GameError('Игрок с таким именем уже в комнате')
+      return { room, player: namesake, isNew: false }
+    }
     return { room, player: this.addPlayer(room, name), isNew: true }
   }
 
@@ -183,7 +197,19 @@ export class RoomManager {
   rename(room: Room, playerId: string, rawName: unknown) {
     const name = cleanName(rawName)
     if (!name) throw new GameError('Имя должно быть от 2 до 20 символов')
-    this.player(room, playerId).name = name
+    const player = this.player(room, playerId)
+    if (this.findByName(room, name, playerId)) throw new GameError('Это имя уже занято')
+    player.name = name
+  }
+
+  /** Host removes another player (e.g. an offline duplicate). */
+  kick(room: Room, hostId: string, targetId: unknown): Player {
+    this.requireHost(room, hostId)
+    if (targetId === hostId) throw new GameError('Нельзя удалить себя — нажмите «Выйти»')
+    if (typeof targetId !== 'string' || !room.players.some((p) => p.id === targetId)) {
+      throw new GameError('Игрок не найден')
+    }
+    return this.leave(room, targetId)
   }
 
   // ---------- lobby & game ----------

@@ -61,6 +61,23 @@ export function registerHub(io: Server, rooms = new RoomManager()) {
     broadcast(room)
   }
 
+  /**
+   * Detach a removed player's sockets from the room. Each one (except `keep`)
+   * gets 'room:left', so its client clears the token and goes home.
+   */
+  function evict(code: string, socketIds: string[], opts: { keep?: string; notice?: string } = {}) {
+    for (const sid of socketIds) {
+      const s = io.sockets.sockets.get(sid) as HubSocket | undefined
+      if (!s) continue
+      s.leave(channel(code))
+      s.data.code = undefined
+      s.data.playerId = undefined
+      if (sid === opts.keep) continue
+      if (opts.notice) s.emit('toast', { text: opts.notice, kind: 'warning' })
+      s.emit('room:left')
+    }
+  }
+
   /** Wrap a handler: catch user errors and always answer the ack. */
   function handle<T>(socket: HubSocket, fn: (payload: Record<string, unknown>) => T) {
     return (payload: unknown, ack?: unknown) => {
@@ -118,14 +135,7 @@ export function registerHub(io: Server, rooms = new RoomManager()) {
       const wasHost = room.hostId === playerId
       const sockets = [...rooms.player(room, playerId).sockets]
       const player = rooms.leave(room, playerId)
-      for (const sid of sockets) {
-        const s = io.sockets.sockets.get(sid) as HubSocket | undefined
-        if (!s) continue
-        s.leave(channel(room.code))
-        s.data.code = undefined
-        s.data.playerId = undefined
-        if (sid !== socket.id) s.emit('room:left')
-      }
+      evict(room.code, sockets, { keep: socket.id })
       announcedOffline.delete(playerId)
       if (rooms.rooms.has(room.code)) {
         toast(room, `${player.name} покидает комнату`, 'warning')
@@ -135,6 +145,19 @@ export function registerHub(io: Server, rooms = new RoomManager()) {
         }
         broadcast(room)
       }
+      return null
+    }))
+
+    socket.on('player:kick', handle(socket, (p) => {
+      const { room, playerId } = current(socket)
+      const target = room.players.find((x) => x.id === p.playerId)
+      // Collect sockets before the player record is removed.
+      const sockets = target ? [...target.sockets] : []
+      const kicked = rooms.kick(room, playerId, p.playerId)
+      evict(room.code, sockets, { notice: 'Ведущий удалил вас из комнаты' })
+      announcedOffline.delete(kicked.id)
+      toast(room, `${kicked.name} удалён из комнаты`, 'warning')
+      broadcast(room)
       return null
     }))
 

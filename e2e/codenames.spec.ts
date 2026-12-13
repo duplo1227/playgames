@@ -165,3 +165,46 @@ test('four players play a full Codenames match; operatives never see the key', a
 
   for (const p of [anna, boris, vera, gleb]) await p!.context.close()
 })
+
+test('a player who lost their session reclaims the seat by name; host can kick', async ({ browser }) => {
+  const [anna, boris, borisSafari, vera] = await Promise.all([1, 2, 3, 4].map(() => newPlayer(browser)))
+
+  await open(anna!.page, '/')
+  await anna!.page.getByTestId('game-codenames').click()
+  await anna!.page.getByLabel('Ваше имя').fill('Анна')
+  await anna!.page.getByRole('dialog').getByRole('button', { name: 'Создать комнату' }).click()
+  const code = (await anna!.page.getByTestId('room-code').textContent())!.trim()
+
+  await joinRoom(boris!.page, code, 'Борис')
+  await boris!.page.getByTestId('seat-blue-spymaster').click()
+  await expect(anna!.page.getByTestId('team-blue')).toContainText('Борис')
+
+  // Same name while Борис is online: refused, the form stays open.
+  await open(borisSafari!.page, `/room/${code}`)
+  await borisSafari!.page.getByLabel('Ваше имя').fill('борис')
+  await borisSafari!.page.getByRole('button', { name: 'Войти' }).click()
+  await expect(borisSafari!.page.getByTestId('toast').filter({ hasText: 'уже в комнате' })).toBeVisible()
+  await expect(borisSafari!.page.getByLabel('Ваше имя')).toBeVisible()
+
+  // Борис's original browser goes away; a new browser takes over his seat.
+  await boris!.context.close()
+  await expect(anna!.page.getByText('не в сети')).toBeVisible()
+  await borisSafari!.page.getByRole('button', { name: 'Войти' }).click()
+  await expect(borisSafari!.page.getByTestId('room-code')).toHaveText(code)
+  await expect(anna!.page.getByTestId('player')).toHaveCount(2)
+  await expect(borisSafari!.page.getByTestId('team-blue')).toContainText('Борис (вы)')
+
+  // Host kicks Вера with a two-tap confirm.
+  await joinRoom(vera!.page, code, 'Вера')
+  await expect(anna!.page.getByTestId('player')).toHaveCount(3)
+  const veraRow = anna!.page.getByTestId('player').filter({ hasText: 'Вера' })
+  await veraRow.getByRole('button', { name: /Удалить Вера/ }).click()
+  await veraRow.getByRole('button', { name: 'Подтвердить удаление: Вера' }).click()
+  await expect(anna!.page.getByTestId('player')).toHaveCount(2)
+  await expect(vera!.page).toHaveURL(/\/$/)
+  await expect(vera!.page.getByTestId('toast').filter({ hasText: 'Ведущий удалил вас' })).toBeVisible()
+  // Non-hosts don't get kick buttons.
+  await expect(borisSafari!.page.getByRole('button', { name: /Удалить/ })).toHaveCount(0)
+
+  for (const p of [anna, borisSafari, vera]) await p!.context.close()
+})

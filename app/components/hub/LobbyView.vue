@@ -60,7 +60,7 @@ async function start() {
       <InviteBox :code="room.code" />
       <UiCard>
         <h2 class="mb-2 text-lg font-black">Игроки · {{ room.players.length }}</h2>
-        <PlayerList :players="room.players" :me-id="room.meId" />
+        <PlayerList :players="room.players" :me-id="room.meId" :can-kick="isHost" @kick="(playerId) => hub.run('player:kick', { playerId })" />
       </UiCard>
     </div>
   </div>
