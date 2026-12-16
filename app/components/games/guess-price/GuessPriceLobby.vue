@@ -16,13 +16,10 @@ const set = (patch: Partial<GuessPriceConfig>) => props.api.config({ type: 'set'
 
 const on = computed(() => new Set(config.value.categories))
 function toggle(c: PriceCategory) {
-  const next = new Set(on.value)
-  if (next.has(c)) {
-    // At least one category always stays on.
-    if (next.size === 1) return
-    next.delete(c)
-  } else next.add(c)
-  set({ categories: PRICE_CATEGORIES.filter((x) => next.has(x)) })
+  // At least one category always stays on.
+  if (on.value.has(c) && on.value.size === 1) return
+  // The server flips the category against its own current list, so fast taps never overwrite each other.
+  props.api.config({ type: 'toggle', category: c })
 }
 
 const hostName = computed(() => props.room.players.find((p) => p.isHost)?.name ?? 'ведущий')

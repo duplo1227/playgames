@@ -70,7 +70,8 @@ test('Угадай цену: secret guesses, multipliers, 0–1000 points, tie a
   await expect(anna.page.getByTestId('gp-cat-повседневное')).toHaveAttribute('aria-pressed', 'true')
   await expect(boris.page.getByTestId('gp-rounds-5')).toHaveCount(0)
   await expect(boris.page.getByTestId('meme-settings-summary')).toContainText('Раундов5')
-  await expect(boris.page.getByTestId('meme-settings-summary')).toContainText('повседневное')
+  // Exactly one category: the summary says «повседневное», not «все».
+  await expect(boris.page.getByTestId('meme-settings-summary')).toContainText('Категорииповседневное')
   await anna.page.getByTestId('start-game').click()
 
   const titles = new Set<string>()

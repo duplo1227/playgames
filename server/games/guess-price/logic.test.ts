@@ -223,6 +223,19 @@ describe('categories', () => {
     expect(s.totalRounds).toBe(2)
   })
 
+  it('toggles one category against the current list, so fast taps never overwrite each other', () => {
+    const c = ctx()
+    const toggle = (cfg: GuessPriceConfig, category: unknown, who = 'anna') =>
+      game.handleConfigAction(cfg, who, { type: 'toggle', category }, c)
+    let cfg = config()
+    for (const cat of ['рекорды', 'роскошь', 'дичь']) cfg = toggle(cfg, cat)
+    expect(cfg.categories).toEqual(['повседневное'])
+    expect(() => toggle(cfg, 'повседневное')).toThrow('хотя бы одну')
+    expect(toggle(cfg, 'дичь').categories).toEqual(['дичь', 'повседневное'])
+    expect(() => toggle(cfg, 'мебель')).toThrow(GameError)
+    expect(() => toggle(cfg, 'дичь', 'boris')).toThrow('ведущий')
+  })
+
   it('validates lobby settings', () => {
     const c = ctx()
     const set = (patch: unknown, who = 'anna') => game.handleConfigAction(config(), who, { type: 'set', patch }, c)

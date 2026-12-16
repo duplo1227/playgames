@@ -111,8 +111,17 @@ export function handleConfigAction(
   ctx: GameContext,
 ): GuessPriceConfig {
   const action = asAction(rawAction)
-  if (action.type !== 'set') throw new GameError('Неизвестное действие')
+  if (action.type !== 'set' && action.type !== 'toggle') throw new GameError('Неизвестное действие')
   if (playerId !== ctx.hostId) throw new GameError('Настройки меняет ведущий')
+  if (action.type === 'toggle') {
+    // Flips one category against the server's current list, so fast taps never overwrite each other.
+    const cat = (action as { category?: unknown }).category
+    if (!PRICE_CATEGORIES.includes(cat as PriceCategory)) throw new GameError('Некорректные категории')
+    const has = config.categories.includes(cat as PriceCategory)
+    if (has && config.categories.length === 1) throw new GameError('Выберите хотя бы одну категорию')
+    const categories = PRICE_CATEGORIES.filter((x) => (x === cat ? !has : config.categories.includes(x)))
+    return { ...config, categories }
+  }
   const p = action.patch
   if (!p || typeof p !== 'object') throw new GameError('Некорректные настройки')
   const patch = p as Record<string, unknown>
