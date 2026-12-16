@@ -13,7 +13,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "memes:import": "node scripts/import-memes.mjs",
-    "memes:rename": "node scripts/rename-raw.mjs"
+    "memes:rename": "node scripts/rename-raw.mjs",
+    "prices:import": "node scripts/import-prices.mjs"
   },
   "dependencies": {
     "engine.io": "^6.6.13",

@@ -20,7 +20,7 @@ const medal = (i: number) => ['🥇', '🥈', '🥉'][i] ?? `${i + 1}.`
       <span class="min-w-0 flex-1 truncate font-extrabold">
         {{ row.name }}<span v-if="row.playerId === meId" class="font-bold text-muted"> (вы)</span>
       </span>
-      <span class="text-lg font-black tabular-nums">{{ row.score }}</span>
+      <span class="text-lg font-black tabular-nums">{{ row.score.toLocaleString("ru-RU") }}</span>
     </li>
   </ol>
 </template>

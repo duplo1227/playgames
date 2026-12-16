@@ -1,0 +1,974 @@
+[
+  {
+    "id": "apple-polishing-cloth",
+    "title": "Тряпочка Apple для экрана",
+    "hint": "Обычная микрофибра с логотипом",
+    "priceUsd": 19,
+    "category": "дичь",
+    "year": 2021,
+    "source": "https://www.apple.com/shop/product/MM6F3AM/A"
+  },
+  {
+    "id": "supreme-brick",
+    "title": "Кирпич Supreme",
+    "hint": "Просто кирпич. С логотипом. Цена в магазине",
+    "priceUsd": 30,
+    "category": "дичь",
+    "year": 2016,
+    "source": "https://stockx.com/supreme-brick-brick"
+  },
+  {
+    "id": "supreme-brick-resale",
+    "title": "Тот же кирпич Supreme на перепродаже",
+    "hint": "Последняя сделка на StockX",
+    "priceUsd": 332,
+    "category": "дичь",
+    "year": 2026,
+    "source": "https://stockx.com/supreme-brick-brick"
+  },
+  {
+    "id": "prada-paperclip",
+    "title": "Скрепка Prada",
+    "hint": "Серебристая скрепка-зажим для денег",
+    "priceUsd": 197,
+    "category": "дичь",
+    "year": 2017,
+    "source": "https://www.aol.com/articles/dumbest-things-designer-companies-ever-171400680.html"
+  },
+  {
+    "id": "mschf-big-red-boot",
+    "title": "Big Red Boot от MSCHF",
+    "hint": "Огромные красные мультяшные сапоги",
+    "priceUsd": 350,
+    "category": "дичь",
+    "year": 2023,
+    "source": "https://stockx.com/mschf-big-red-boot"
+  },
+  {
+    "id": "balenciaga-trash-pouch",
+    "title": "Сумка Balenciaga «мусорный пакет»",
+    "hint": "Кожаная, выглядит как мешок для мусора",
+    "priceUsd": 1790,
+    "category": "дичь",
+    "year": 2022,
+    "source": "https://www.papermag.com/balenciaga-trash-pouch"
+  },
+  {
+    "id": "balenciaga-lays",
+    "title": "Клатч Balenciaga «пачка Lay's»",
+    "hint": "Чипсы в комплект не входят",
+    "priceUsd": 1800,
+    "category": "дичь",
+    "year": 2022,
+    "source": "https://fortune.com/2022/10/17/balenciaga-lays-clutch-purse-handbag-1800-dollars/"
+  },
+  {
+    "id": "supreme-weights",
+    "title": "Силовая стойка с блинами Supreme",
+    "hint": "Красная, для качалки",
+    "priceUsd": 4000,
+    "category": "дичь",
+    "year": 2024,
+    "source": "https://www.complex.com/style/2016/09/supreme-10-weirdest-items"
+  },
+  {
+    "id": "lv-airplane-bag",
+    "title": "Сумка Louis Vuitton в форме самолёта",
+    "hint": "Летать не умеет",
+    "priceUsd": 39000,
+    "category": "дичь",
+    "year": 2021,
+    "source": "https://www.foxbusiness.com/lifestyle/louis-vuitton-releases-39k-airplane-themed-purse-prompting-online-ridicule"
+  },
+  {
+    "id": "cessna-150",
+    "title": "Настоящий самолёт Cessna 150 (1968) б/у",
+    "hint": "Умеет летать. Сравни с сумкой LV",
+    "priceUsd": 32300,
+    "category": "дичь",
+    "year": 2021,
+    "source": "https://www.thestandard.com.hk/world/article/169640/Costlier-than-some-aircraft-US39000-Louis-Vuitton-bag-makes-jaws-drop"
+  },
+  {
+    "id": "labubu-blind-box",
+    "title": "Лабубу в обычной коробке Pop Mart",
+    "hint": "Стартовая цена в магазине",
+    "priceUsd": 7.46,
+    "category": "повседневное",
+    "year": 2025,
+    "source": "https://www.ctvnews.ca/lifestyle/article/labubu-human-sized-figure-sells-for-over-us150000-at-beijing-auction/"
+  },
+  {
+    "id": "labubu-life-size",
+    "title": "Лабубу в человеческий рост (131 см)",
+    "hint": "Рекорд аукциона в Пекине",
+    "priceUsd": 150000,
+    "category": "рекорды",
+    "year": 2025,
+    "source": "https://www.bloomberg.com/news/articles/2025-06-11/labubu-doll-fetches-150-000-at-china-auction-as-demand-rages"
+  },
+  {
+    "id": "comedian-banana",
+    "title": "Банан, приклеенный скотчем к стене",
+    "hint": "Арт-объект «Comedian», аукцион Sotheby's",
+    "priceUsd": 6200000,
+    "category": "рекорды",
+    "year": 2024,
+    "source": "https://www.theartnewspaper.com/2024/11/21/maurizio-cattelan-banana-sothebys-6-million-auction-comedian"
+  },
+  {
+    "id": "comedian-banana-2019",
+    "title": "Тот же банан на стене, первая продажа",
+    "hint": "Art Basel 2019",
+    "priceUsd": 120000,
+    "category": "рекорды",
+    "year": 2019,
+    "source": "https://m.washingtontimes.com/news/2024/nov/21/banana-taped-wall-fetches-6-million-auction/"
+  },
+  {
+    "id": "gilmour-black-strat",
+    "title": "Гитара Black Strat Дэвида Гилмора",
+    "hint": "Самая дорогая гитара в истории",
+    "priceUsd": 14550000,
+    "category": "рекорды",
+    "year": 2026,
+    "source": "https://luxe.digital/lifestyle/scene/most-expensive-paintings/"
+  },
+  {
+    "id": "double-eagle-coin",
+    "title": "Монета Double Eagle 1933 года",
+    "hint": "Самая дорогая монета на аукционе",
+    "priceUsd": 18900000,
+    "category": "рекорды",
+    "year": 2021,
+    "source": "https://www.buzzfeed.com/mikespohr/18-artifacts-from-historys-biggest-events-people-bought"
+  },
+  {
+    "id": "ruby-slippers",
+    "title": "Рубиновые туфельки из «Волшебника страны Оз»",
+    "hint": "С комиссией аукциона",
+    "priceUsd": 32500000,
+    "category": "рекорды",
+    "year": 2024,
+    "source": "https://www.buzzfeed.com/mikespohr/18-artifacts-from-historys-biggest-events-people-bought"
+  },
+  {
+    "id": "trex-sue",
+    "title": "Скелет тираннозавра «Сью»",
+    "hint": "Первый динозавр, проданный на аукционе",
+    "priceUsd": 8200000,
+    "category": "рекорды",
+    "year": 1997,
+    "source": "https://www.sothebys.com/en/videos/historic-bidding-battle-for-stegosaurus-fossil-sets-new-auction-record-at-44-6-million"
+  },
+  {
+    "id": "trex-stan",
+    "title": "Скелет тираннозавра «Стэн»",
+    "hint": "Аукцион 2020 года",
+    "priceUsd": 31800000,
+    "category": "рекорды",
+    "year": 2020,
+    "source": "https://abcnews.go.com/US/wireStory/stegosaurus-fossil-fetches-45m-setting-record-dinosaur-auctions-112043944"
+  },
+  {
+    "id": "stegosaurus-apex",
+    "title": "Скелет стегозавра «Апекс»",
+    "hint": "Самый дорогой динозавр в истории",
+    "priceUsd": 44600000,
+    "category": "рекорды",
+    "year": 2024,
+    "source": "https://www.npr.org/2024/07/17/nx-s1-5043576/apex-the-stegosaurus-sells-on-auction-for-record-44-6-million"
+  },
+  {
+    "id": "ferrari-250-gto",
+    "title": "Ferrari 250 GTO 1962 года",
+    "hint": "Аукцион RM Sotheby's",
+    "priceUsd": 48400000,
+    "category": "роскошь",
+    "year": 2018,
+    "source": "https://www.motorious.com/articles/vehicle-make-6/the-10-most-expensive-cars-ever-sold-at-auction/"
+  },
+  {
+    "id": "oppenheimer-blue",
+    "title": "Бриллиант Oppenheimer Blue",
+    "hint": "Самый дорогой камень на аукционе на момент продажи",
+    "priceUsd": 57600000,
+    "category": "роскошь",
+    "year": 2016,
+    "source": "https://marketrealist.com/story/what-are-the-most-expensive-items-sold-at-an-auction"
+  },
+  {
+    "id": "mercedes-uhlenhaut",
+    "title": "Mercedes-Benz 300 SLR Uhlenhaut Coupé",
+    "hint": "Самая дорогая машина в истории",
+    "priceUsd": 143000000,
+    "category": "роскошь",
+    "year": 2022,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "salvator-mundi",
+    "title": "Картина «Спаситель мира» Леонардо да Винчи",
+    "hint": "Самая дорогая картина в истории",
+    "priceUsd": 450300000,
+    "category": "рекорды",
+    "year": 2017,
+    "source": "https://www.masterworks.com/academy/tag/most-expensive-painting-ever-sold"
+  },
+  {
+    "id": "villa-leopolda",
+    "title": "Вилла Леопольда на Лазурном берегу",
+    "hint": "Оценка (сделка сорвалась)",
+    "priceUsd": 750000000,
+    "category": "роскошь",
+    "year": 2008,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "air-force-one",
+    "title": "Два новых борта Air Force One",
+    "hint": "Контракт на оба самолёта",
+    "priceUsd": 3900000000,
+    "category": "роскошь",
+    "year": 2018,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "antilia",
+    "title": "Небоскрёб-дом Antilia в Мумбаи",
+    "hint": "Частный дом одного миллиардера",
+    "priceUsd": 4600000000,
+    "category": "роскошь",
+    "year": 2023,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "iss",
+    "title": "Международная космическая станция",
+    "hint": "Общая стоимость программы",
+    "priceUsd": 150000000000,
+    "category": "рекорды",
+    "year": 2026,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "rr-droptail",
+    "title": "Rolls-Royce La Rose Noire Droptail",
+    "hint": "Самая дорогая новая машина в мире, всего 4 штуки",
+    "priceUsd": 30000000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://www.spinny.com/blog/most-expensive-cars-in-the-world/"
+  },
+  {
+    "id": "rr-boat-tail",
+    "title": "Rolls-Royce Boat Tail",
+    "hint": "Кабриолет-яхта, по слухам одна у Бейонсе и Jay-Z",
+    "priceUsd": 28000000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://www.spinny.com/blog/most-expensive-cars-in-the-world/"
+  },
+  {
+    "id": "bugatti-voiture-noire",
+    "title": "Bugatti La Voiture Noire",
+    "hint": "«Чёрная машина», единственный экземпляр",
+    "priceUsd": 13400000,
+    "category": "роскошь",
+    "year": 2019,
+    "source": "https://www.autoblog.com/features/2026-most-expensive-cars-in-the-world"
+  },
+  {
+    "id": "bugatti-tourbillon",
+    "title": "Bugatti Tourbillon",
+    "hint": "Самый дорогой серийный гиперкар, который можно заказать",
+    "priceUsd": 4100000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://www.aol.com/articles/10-most-expensive-luxury-cars-221110187.html"
+  },
+  {
+    "id": "rr-sweptail",
+    "title": "Rolls-Royce Sweptail",
+    "hint": "Строили 4 года по заказу одного клиента",
+    "priceUsd": 13000000,
+    "category": "роскошь",
+    "year": 2017,
+    "source": "https://www.money.it/auto-piu-costose-mondo-classifica-2025"
+  },
+  {
+    "id": "bugatti-divo",
+    "title": "Bugatti Divo",
+    "hint": "Для тех, кому Chiron «слишком обычный»",
+    "priceUsd": 5770000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://www.rac.co.uk/drive/advice/driving-advice/most-expensive-cars-in-the-world"
+  },
+  {
+    "id": "pagani-codalunga",
+    "title": "Pagani Huayra Codalunga",
+    "hint": "Длиннохвостая Пагани ручной сборки",
+    "priceUsd": 7740000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://www.rac.co.uk/drive/advice/driving-advice/most-expensive-cars-in-the-world"
+  },
+  {
+    "id": "bentley-bacalar",
+    "title": "Bentley Bacalar",
+    "hint": "Всего 12 штук в мире",
+    "priceUsd": 1900000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://motor1.com/features/308149/most-expensive-new-cars-ever/3829441/"
+  },
+  {
+    "id": "scg-007s",
+    "title": "Гиперкар SCG 007s",
+    "hint": "Американский гоночный гиперкар для дорог",
+    "priceUsd": 2300000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://motor1.com/features/308149/most-expensive-new-cars-ever/3829443/"
+  },
+  {
+    "id": "brunei-cars",
+    "title": "Вся коллекция машин султана Брунея",
+    "hint": "Около 7000 автомобилей, оценка",
+    "priceUsd": 5248800000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://www.honestjohn.co.uk/guides/expensive-cars"
+  },
+  {
+    "id": "patek-grandmaster",
+    "title": "Часы Patek Philippe Grandmaster Chime 6300A",
+    "hint": "Самые дорогие наручные часы в истории",
+    "priceUsd": 31190000,
+    "category": "рекорды",
+    "year": 2019,
+    "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_watches_sold_at_auction"
+  },
+  {
+    "id": "patek-graves",
+    "title": "Карманные часы Patek Philippe Henry Graves",
+    "hint": "Самые дорогие карманные часы",
+    "priceUsd": 23980000,
+    "category": "рекорды",
+    "year": 2014,
+    "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_watches_sold_at_auction"
+  },
+  {
+    "id": "paul-newman-daytona",
+    "title": "Rolex Daytona Пола Ньюмана",
+    "hint": "Часы актёра, 50 лет хранились в семье",
+    "priceUsd": 17750000,
+    "category": "рекорды",
+    "year": 2017,
+    "source": "https://teddybaldassarre.com/en-int/blogs/watches/expensive-watches"
+  },
+  {
+    "id": "rolex-the-king",
+    "title": "Rolex Daytona «The King»",
+    "hint": "Усыпан камнями, аукцион Sotheby’s",
+    "priceUsd": 5230100,
+    "category": "роскошь",
+    "year": 2025,
+    "source": "https://www.sothebys.com/en/articles/the-5-most-expensive-rolex-watches-sold-by-sothebys-in-the-first-half-of-2024?locale=it"
+  },
+  {
+    "id": "rolex-dragon",
+    "title": "Rolex Ref. 6100 «Dragon»",
+    "hint": "Редчайший винтажный Rolex",
+    "priceUsd": 1758000,
+    "category": "роскошь",
+    "year": 2025,
+    "source": "https://www.sothebys.com/en/articles/the-5-most-expensive-rolex-watches"
+  },
+  {
+    "id": "ap-grosse-piece",
+    "title": "Audemars Piguet «Grosse Pièce»",
+    "hint": "Самые сложные карманные часы AP",
+    "priceUsd": 7736000,
+    "category": "роскошь",
+    "year": 2025,
+    "source": "https://www.sothebys.com/en/articles/the-top-5-most-expensive-audemars-piguet-watches-sold-at-sothebys-in-2024?locale=de"
+  },
+  {
+    "id": "rolex-bao-dai",
+    "title": "Rolex последнего императора Вьетнама",
+    "hint": "Модель Bao Dai Ref. 6062",
+    "priceUsd": 5215622,
+    "category": "роскошь",
+    "year": 2017,
+    "source": "https://www.invaluable.com/blog/most-expensive-watches/"
+  },
+  {
+    "id": "graff-hallucination",
+    "title": "Часы Graff Hallucination",
+    "hint": "Часы из цветных бриллиантов, оценка",
+    "priceUsd": 55000000,
+    "category": "роскошь",
+    "year": 2014,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "incomparable-necklace",
+    "title": "Колье L’Incomparable",
+    "hint": "Бриллиантовое колье, оценка",
+    "priceUsd": 55000000,
+    "category": "роскошь",
+    "year": 2013,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "tuna-2026",
+    "title": "Тунец весом 243 кг",
+    "hint": "Рекорд новогоднего рыбного аукциона в Токио",
+    "priceUsd": 3240000,
+    "category": "рекорды",
+    "year": 2026,
+    "source": "https://www.cbsnews.com/news/bluefin-tuna-record-3-2-million-tokyo-auction-massive"
+  },
+  {
+    "id": "jordan-dynasty",
+    "title": "6 пар кроссовок Майкла Джордана",
+    "hint": "«Dynasty Collection» с финалов НБА",
+    "priceUsd": 8000000,
+    "category": "рекорды",
+    "year": 2024,
+    "source": "https://statista.com/statistics/1244757/most-expensive-sneakers-sold-at-auctions-worldwide"
+  },
+  {
+    "id": "jordan-last-dance",
+    "title": "Air Jordan 13 из «Последнего танца»",
+    "hint": "Ношены Джорданом в финале 1998",
+    "priceUsd": 2200000,
+    "category": "рекорды",
+    "year": 2023,
+    "source": "https://sothebysrealty.ae/the-journal/most-expensive-nike-shoes"
+  },
+  {
+    "id": "yeezy-grammy",
+    "title": "Nike Air Yeezy Канье с «Грэмми»",
+    "hint": "Прототипы, в которых он выступал",
+    "priceUsd": 1800000,
+    "category": "рекорды",
+    "year": 2021,
+    "source": "https://sg.news.yahoo.com/michael-jordan-game-worn-nike-150757259.html"
+  },
+  {
+    "id": "nike-air-ship",
+    "title": "Nike Air Ship Майкла Джордана",
+    "hint": "Игровые кроссовки новичка Джордана",
+    "priceUsd": 1472000,
+    "category": "рекорды",
+    "year": 2021,
+    "source": "https://en.tempo.co/amp/1876842/10-most-expensive-sneakers-ever-sold"
+  },
+  {
+    "id": "nike-moon-shoe",
+    "title": "Nike «Moon Shoe» 1972 года",
+    "hint": "Сшиты вручную первыми сотрудниками Nike",
+    "priceUsd": 437500,
+    "category": "рекорды",
+    "year": 2019,
+    "source": "https://www.highsnobiety.com/p/most-expensive-sneakers-ever-sold"
+  },
+  {
+    "id": "aj1-chicago",
+    "title": "Air Jordan 1 «Chicago» Джордана",
+    "hint": "Игровая пара 1985 года",
+    "priceUsd": 560000,
+    "category": "рекорды",
+    "year": 2020,
+    "source": "https://sg.style.yahoo.com/25-most-expensive-air-jordan-142826873.html"
+  },
+  {
+    "id": "lebron-zoom-generation",
+    "title": "Nike Air Zoom Generation Леброна",
+    "hint": "Игровые кроссовки ЛеБрона",
+    "priceUsd": 222000,
+    "category": "рекорды",
+    "year": 2021,
+    "source": "https://www.sneakerfreaker.com/performance/features/the-most-expensive-sneakers-sold-at-auction"
+  },
+  {
+    "id": "nike-air-mag",
+    "title": "Nike Air Mag",
+    "hint": "Кроссовки из «Назад в будущее»",
+    "priceUsd": 200000,
+    "category": "рекорды",
+    "year": 2016,
+    "source": "https://luxe.digital/style/most-expensive-sneakers.md"
+  },
+  {
+    "id": "jordan-flu-game",
+    "title": "Air Jordan 12 «Flu Game»",
+    "hint": "В них Джордан играл с температурой",
+    "priceUsd": 104000,
+    "category": "рекорды",
+    "year": 2013,
+    "source": "https://www.inverse.com/input/style/most-expensive-sneakers-shoes-ever-sold-auction-kanye-west-yeezy-nike-michael-jordan/amp"
+  },
+  {
+    "id": "jordan-jersey-1998",
+    "title": "Игровая майка Джордана с финала 1998",
+    "hint": "Самый дорогой спортивный мерч на тот момент",
+    "priceUsd": 10100000,
+    "category": "рекорды",
+    "year": 2022,
+    "source": "https://statista.com/chart/amp/29726/most-expensive-sneakers-sold-at-auctions"
+  },
+  {
+    "id": "pikachu-illustrator",
+    "title": "Карточка Pokémon «Pikachu Illustrator»",
+    "hint": "Продал Логан Пол, рекорд Гиннесса",
+    "priceUsd": 16492000,
+    "category": "рекорды",
+    "year": 2026,
+    "source": "https://www.guinnessworldrecords.com/world-records/782465-most-expensive-trading-card-sold-at-auction-overall"
+  },
+  {
+    "id": "pikachu-illustrator-2021",
+    "title": "Та же карточка Pikachu, покупка Логана Пола",
+    "hint": "Сколько он сам за неё заплатил",
+    "priceUsd": 5275000,
+    "category": "рекорды",
+    "year": 2021,
+    "source": "https://www.guinnessworldrecords.com/world-records/782465-most-expensive-trading-card-sold-at-auction-overall"
+  },
+  {
+    "id": "superbowl-ad-2026",
+    "title": "30 секунд рекламы на Супербоуле",
+    "hint": "Средняя цена слота в 2026",
+    "priceUsd": 8000000,
+    "category": "рекорды",
+    "year": 2026,
+    "source": "https://www.statista.com/statistics/217134/super-bowl-commercials-average-cost"
+  },
+  {
+    "id": "superbowl-ad-1967",
+    "title": "30 секунд рекламы на первом Супербоуле",
+    "hint": "1967 год",
+    "priceUsd": 37500,
+    "category": "рекорды",
+    "year": 1967,
+    "source": "https://www.hellomagazine.com/film/881951/2026-super-bowl-commercial-cost-breaks-records/"
+  },
+  {
+    "id": "bigmac-usa",
+    "title": "Биг Мак в США",
+    "hint": "Июль 2026",
+    "priceUsd": 6.22,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://datahub.io/core/big-mac-index"
+  },
+  {
+    "id": "bigmac-switzerland",
+    "title": "Биг Мак в Швейцарии",
+    "hint": "Самый дорогой Биг Мак в мире",
+    "priceUsd": 9.04,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://datahub.io/core/big-mac-index"
+  },
+  {
+    "id": "bigmac-indonesia",
+    "title": "Биг Мак в Индонезии",
+    "hint": "Июль 2026",
+    "priceUsd": 2.38,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://datahub.io/core/big-mac-index"
+  },
+  {
+    "id": "virgin-galactic",
+    "title": "Билет в космос Virgin Galactic",
+    "hint": "Пара минут невесомости",
+    "priceUsd": 750000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://bjtonline.com/business-jet-news/4-space-tourism-experiences-you-can-book-today"
+  },
+  {
+    "id": "space-balloon",
+    "title": "Полёт на стратосферном шаре",
+    "hint": "«Почти космос» на воздушном шаре",
+    "priceUsd": 125000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://spacenexus.us/guide/space-tourism-cost"
+  },
+  {
+    "id": "new-shepard-first-seat",
+    "title": "Первое место в ракете Безоса New Shepard",
+    "hint": "Продано на аукционе",
+    "priceUsd": 28000000,
+    "category": "рекорды",
+    "year": 2021,
+    "source": "https://spacenexus.us/guide/space-tourism-cost"
+  },
+  {
+    "id": "labubu-three-wise",
+    "title": "Набор из трёх больших Лабубу «Three Wise»",
+    "hint": "40 см каждая, аукцион в Пекине",
+    "priceUsd": 76120,
+    "category": "рекорды",
+    "year": 2025,
+    "source": "https://www.taipeitimes.com/News/world/archives/2025/06/12/2003838495"
+  },
+  {
+    "id": "labubu-brown",
+    "title": "Коричневый Лабубу 160 см",
+    "hint": "Аукцион в Пекине",
+    "priceUsd": 132000,
+    "category": "рекорды",
+    "year": 2025,
+    "source": "https://gulfnews.com/lifestyle/7-most-expensive-labubu-in-the-world-record-breaking-sales-that-shocked-collectors-1.500177403"
+  },
+  {
+    "id": "lv-airplane-resale",
+    "title": "Сумка-самолёт LV на перепродаже",
+    "hint": "Стала коллекционной после смерти дизайнера",
+    "priceUsd": 60000,
+    "category": "дичь",
+    "year": 2025,
+    "source": "https://supercarblondie.com/louis-vuitton-plane-bag-same-price-as-airplane"
+  },
+  {
+    "id": "balenciaga-lace-earrings",
+    "title": "Серьги Balenciaga в виде шнурков",
+    "hint": "Просто шнурки. В ушах",
+    "priceUsd": 261,
+    "category": "дичь",
+    "year": 2022,
+    "source": "https://t2online.in/goodlife/fashion-beauty/chips-to-trash-the-balenciaga-bags-that-have-fired-up-the-internet/135450"
+  },
+  {
+    "id": "kate-spade-chips",
+    "title": "Сумка Kate Spade «пачка снеков»",
+    "hint": "«Бюджетная» версия чипсов Balenciaga",
+    "priceUsd": 378,
+    "category": "дичь",
+    "year": 2022,
+    "source": "https://www.thetakeout.com/1884999/balenciaga-would-like-to-sell-you-1-050-grocery-bags-1821254959/"
+  },
+  {
+    "id": "lobster-slippers",
+    "title": "Тапки-лобстеры",
+    "hint": "С Амазона",
+    "priceUsd": 13,
+    "category": "дичь",
+    "year": 2025,
+    "source": "https://www.aol.com/21-frankly-weird-things-sold-130000262.html"
+  },
+  {
+    "id": "snail-soap",
+    "title": "Дозатор для мыла в виде улитки",
+    "hint": "Мыло выдавливается из улитки",
+    "priceUsd": 9.99,
+    "category": "дичь",
+    "year": 2025,
+    "source": "https://www-ak-ms.foxnews.com/deals/amazon-weird-wonderful-products.print"
+  },
+  {
+    "id": "cat-coasters",
+    "title": "Подставки под кружки в виде котов",
+    "hint": "С Амазона",
+    "priceUsd": 9.99,
+    "category": "дичь",
+    "year": 2025,
+    "source": "https://www.foxnews.com/deals/amazon-weird-wonderful-products.print"
+  },
+  {
+    "id": "apple-pro-display",
+    "title": "Монитор Apple Pro Display XDR",
+    "hint": "Тряпочка в комплекте",
+    "priceUsd": 6030,
+    "category": "повседневное",
+    "year": 2021,
+    "source": "https://ca.finance.yahoo.com/news/apple-launches-19-polishing-cloth-120304808.html"
+  },
+  {
+    "id": "pollock-no5",
+    "title": "Картина Джексона Поллока No. 5, 1948",
+    "hint": "Брызги краски",
+    "priceUsd": 140000000,
+    "category": "рекорды",
+    "year": 2006,
+    "source": "https://luxe.digital/lifestyle/scene/most-expensive-paintings/"
+  },
+  {
+    "id": "de-kooning-interchange",
+    "title": "Картина де Кунинга «Interchange»",
+    "hint": "Частная продажа",
+    "priceUsd": 300000000,
+    "category": "рекорды",
+    "year": 2015,
+    "source": "https://www.1stdibs.com/blogs/the-study/?p=356414"
+  },
+  {
+    "id": "cezanne-card-players",
+    "title": "Картина Сезанна «Игроки в карты»",
+    "hint": "Частная продажа",
+    "priceUsd": 250000000,
+    "category": "рекорды",
+    "year": 2011,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "giacometti-pointing-man",
+    "title": "Скульптура Джакометти «Указующий человек»",
+    "hint": "Худой бронзовый человечек",
+    "priceUsd": 141300000,
+    "category": "рекорды",
+    "year": 2015,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "picasso-boy-pipe",
+    "title": "Картина Пикассо «Мальчик с трубкой»",
+    "hint": "Аукцион 2004 года",
+    "priceUsd": 104200000,
+    "category": "рекорды",
+    "year": 2004,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "warner-estate",
+    "title": "Особняк Warner Estate в Беверли-Хиллз",
+    "hint": "Одна из самых дорогих покупок дома в США",
+    "priceUsd": 165000000,
+    "category": "роскошь",
+    "year": 2020,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "private-787",
+    "title": "Частный Boeing 787 Dreamliner",
+    "hint": "Летающий дворец, оценка",
+    "priceUsd": 300000000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "hubble",
+    "title": "Телескоп «Хаббл»",
+    "hint": "Вся миссия целиком",
+    "priceUsd": 16000000000,
+    "category": "рекорды",
+    "year": 2021,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "crown-jewels",
+    "title": "Британские королевские регалии",
+    "hint": "Никогда не продавались, оценка",
+    "priceUsd": 3936600000,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://greyjournal.net/hustle/inspire/most-expensive-things-in-the-world"
+  },
+  {
+    "id": "bigmac-uruguay",
+    "title": "Биг Мак в Уругвае",
+    "hint": "Второй самый дорогой в мире",
+    "priceUsd": 8.75,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://www.quantumrun.com/consulting/?p=20449"
+  },
+  {
+    "id": "bigmac-japan",
+    "title": "Биг Мак в Японии",
+    "hint": "2026 год",
+    "priceUsd": 3.08,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://datahub.io/core/big-mac-index"
+  },
+  {
+    "id": "bigmac-israel",
+    "title": "Биг Мак в Израиле",
+    "hint": "Июль 2026",
+    "priceUsd": 7.67,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://www.jns.org/news/israel-news/israel-ranked-second-in-big-mac-index-2026"
+  },
+  {
+    "id": "bigmac-norway",
+    "title": "Биг Мак в Норвегии",
+    "hint": "2026 год",
+    "priceUsd": 7.51,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://statbase.org/data/are-bigmac-price/"
+  },
+  {
+    "id": "bigmac-uk",
+    "title": "Биг Мак в Великобритании",
+    "hint": "2026 год",
+    "priceUsd": 7.05,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://statbase.org/data/are-bigmac-price/"
+  },
+  {
+    "id": "bigmac-eurozone",
+    "title": "Биг Мак в еврозоне",
+    "hint": "2026 год",
+    "priceUsd": 7.0,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://statbase.org/data/are-bigmac-price/"
+  },
+  {
+    "id": "bigmac-usa-2000",
+    "title": "Биг Мак в США в 2000 году",
+    "hint": "Как было 26 лет назад",
+    "priceUsd": 2.24,
+    "category": "повседневное",
+    "year": 2000,
+    "source": "https://datahub.io/core/big-mac-index"
+  },
+  {
+    "id": "iphone-17-pro-max-us",
+    "title": "iPhone 17 Pro Max в США",
+    "hint": "Без налога",
+    "priceUsd": 1199,
+    "category": "повседневное",
+    "year": 2026,
+    "source": "https://hi-tech.mail.ru/news/141736-iphone-17-pro-max-podeshevel-v-rossii-do-102-tys-rublej/"
+  },
+  {
+    "id": "lowes-brick",
+    "title": "Обычный кирпич в строительном магазине",
+    "hint": "Тот же кирпич, только без логотипа Supreme",
+    "priceUsd": 0.33,
+    "category": "повседневное",
+    "year": 2016,
+    "source": "https://stockx.com/news/en-us/paying-a-supreme-ium/"
+  },
+  {
+    "id": "amazon-microfiber",
+    "title": "Обычная тряпочка из микрофибры на Амазоне",
+    "hint": "Сравни с тряпочкой Apple",
+    "priceUsd": 1.5,
+    "category": "повседневное",
+    "year": 2021,
+    "source": "https://www.bloomberg.com/news/articles/2021-10-19/apple-s-19-screen-cleaning-cloth-sets-high-bar-for-brand-extras"
+  },
+  {
+    "id": "comedian-real-banana",
+    "title": "Сам банан для арт-объекта «Comedian»",
+    "hint": "Купили во фруктовой лавке в Нью-Йорке",
+    "priceUsd": 0.35,
+    "category": "дичь",
+    "year": 2024,
+    "source": "https://www.artforum.com/news/high-roller-pays-6-2-million-for-cattelans-low-hanging-fruit-auction-1234722098/"
+  },
+  {
+    "id": "big-red-boot-resale",
+    "title": "Big Red Boot на перепродаже",
+    "hint": "Через пару лет после хайпа",
+    "priceUsd": 230,
+    "category": "дичь",
+    "year": 2026,
+    "source": "https://stockx.com/mschf-big-red-boot"
+  },
+  {
+    "id": "lv-neverfull",
+    "title": "Сумка Louis Vuitton Neverfull",
+    "hint": "Самая популярная сумка LV",
+    "priceUsd": 2200,
+    "category": "роскошь",
+    "year": 2026,
+    "source": "https://www.thetakeout.com/1884999/balenciaga-would-like-to-sell-you-1-050-grocery-bags-1821254959/"
+  },
+  {
+    "id": "balenciaga-tote",
+    "title": "Огромная сумка-шоппер Balenciaga",
+    "hint": "Похожа на синюю сумку из IKEA",
+    "priceUsd": 3500,
+    "category": "дичь",
+    "year": 2026,
+    "source": "https://www.thetakeout.com/1884999/balenciaga-would-like-to-sell-you-1-050-grocery-bags-1821254959/"
+  },
+  {
+    "id": "aj1-bred-stockx",
+    "title": "Air Jordan 1 «Bred» 1985 года",
+    "hint": "Средняя цена на StockX",
+    "priceUsd": 16000,
+    "category": "роскошь",
+    "year": 2021,
+    "source": "https://stockx.com/news/the-"
+  },
+  {
+    "id": "aj4-eminem",
+    "title": "Air Jordan 4 «Eminem Encore»",
+    "hint": "Коллаборация с Эминемом, перепродажа",
+    "priceUsd": 17200,
+    "category": "роскошь",
+    "year": 2021,
+    "source": "https://stockx.com/news/the-"
+  },
+  {
+    "id": "jordan-converse-1984",
+    "title": "Converse Джордана с Олимпиады 1984",
+    "hint": "Финал против Испании",
+    "priceUsd": 190373,
+    "category": "рекорды",
+    "year": 2017,
+    "source": "https://luxe.digital/style/most-expensive-sneakers.md"
+  },
+  {
+    "id": "pollock-first-sale",
+    "title": "Та же картина Поллока No. 5 при первой продаже",
+    "hint": "Сколько за неё заплатили в первый раз",
+    "priceUsd": 1500,
+    "category": "рекорды",
+    "year": 1948,
+    "source": "https://luxe.digital/lifestyle/scene/most-expensive-paintings/"
+  },
+  {
+    "id": "tuna-2019",
+    "title": "Рекордный тунец 2019 года",
+    "hint": "Прошлый рекорд токийского аукциона",
+    "priceUsd": 2100000,
+    "category": "рекорды",
+    "year": 2019,
+    "source": "https://www.nbcnews.com/world/asia/bluefin-tuna-sells-record-32-million-auction-tokyo-fish-market-rcna252288"
+  },
+  {
+    "id": "pikachu-grade-0",
+    "title": "Pikachu Illustrator в плохом состоянии",
+    "hint": "Её Логан Пол отдал в обмен на идеальную",
+    "priceUsd": 1275000,
+    "category": "рекорды",
+    "year": 2021,
+    "source": "https://www.wsbtv.com/news/trending/i-choose-you-pikachu-logan-pauls-holy-grail-pokmon-card-sells-165m/MF5EHPDAEBB4ZD2UZZFH2ZSG6Y/"
+  },
+  {
+    "id": "superbowl-ad-1995",
+    "title": "30 секунд рекламы на Супербоуле 1995",
+    "hint": "Первый раз дороже миллиона",
+    "priceUsd": 1150000,
+    "category": "рекорды",
+    "year": 1995,
+    "source": "https://www.aol.com/articles/much-does-super-bowl-ad-155905918.html"
+  },
+  {
+    "id": "virgin-galactic-old",
+    "title": "Старый билет Virgin Galactic",
+    "hint": "Цена на прошлом корабле VSS Unity",
+    "priceUsd": 450000,
+    "category": "роскошь",
+    "year": 2024,
+    "source": "https://spacenexus.us/guide/space-tourism-cost"
+  }
+]

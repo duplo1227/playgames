@@ -8,6 +8,8 @@ import MemeBattleLobby from '~/components/games/meme-battle/MemeBattleLobby.vue'
 import MemeBattleBoard from '~/components/games/meme-battle/MemeBattleBoard.vue'
 import WhatMemeLobby from '~/components/games/what-meme/WhatMemeLobby.vue'
 import WhatMemeBoard from '~/components/games/what-meme/WhatMemeBoard.vue'
+import GuessPriceLobby from '~/components/games/guess-price/GuessPriceLobby.vue'
+import GuessPriceBoard from '~/components/games/guess-price/GuessPriceBoard.vue'
 
 /** What the hub hands to a game's lobby-settings and board components. */
 export interface GameApi {
@@ -36,6 +38,7 @@ const COMPONENTS: Record<string, Pick<ClientGame, 'Lobby' | 'Board'>> = {
   codenames: { Lobby: CodenamesLobby, Board: CodenamesBoard },
   'meme-battle': { Lobby: MemeBattleLobby, Board: MemeBattleBoard },
   'what-meme': { Lobby: WhatMemeLobby, Board: WhatMemeBoard },
+  'guess-price': { Lobby: GuessPriceLobby, Board: GuessPriceBoard },
 }
 
 export const CLIENT_GAMES: ClientGame[] = GAME_METAS.flatMap((meta) => {

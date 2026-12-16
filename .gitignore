@@ -13,3 +13,4 @@ logs
 test-results
 playwright-report
 .e2e-library
+content/raw/
