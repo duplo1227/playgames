@@ -226,16 +226,18 @@ describe('categories', () => {
   it('validates lobby settings', () => {
     const c = ctx()
     const set = (patch: unknown, who = 'anna') => game.handleConfigAction(config(), who, { type: 'set', patch }, c)
-    expect(set({ rounds: 15, guessSeconds: 45 })).toMatchObject({ rounds: 15, guessSeconds: 45 })
+    expect(set({ rounds: 15, guessSeconds: 90 })).toMatchObject({ rounds: 15, guessSeconds: 90 })
     expect(set({ categories: ['повседневное', 'рекорды'] }).categories).toEqual(['рекорды', 'повседневное'])
     expect(() => set({ categories: [] })).toThrow('хотя бы одну')
     expect(() => set({ categories: ['мебель'] })).toThrow(GameError)
     expect(() => set({ rounds: 7 })).toThrow(GameError)
-    expect(() => set({ guessSeconds: 60 })).toThrow(GameError)
+    expect(() => set({ guessSeconds: 30 })).toThrow(GameError)
     expect(() => set({ rounds: 5 }, 'boris')).toThrow('ведущий')
     expect(game.normalizeConfig({ ...config(), categories: ['мебель' as PriceCategory] }, c).categories).toEqual([...PRICE_CATEGORIES])
     // An old room config (first-to-N points) becomes the new default.
-    expect(game.normalizeConfig({ pointsToWin: 7, guessSeconds: 20, categories: ['дичь'] } as never, c)).toEqual({ rounds: 10, guessSeconds: 20, categories: ['дичь'] })
+    expect(game.normalizeConfig({ pointsToWin: 7, guessSeconds: 90, categories: ['дичь'] } as never, c)).toEqual({ rounds: 10, guessSeconds: 90, categories: ['дичь'] })
+    // A room still set to an old timer (30 s) moves to the new default (60 s).
+    expect(game.normalizeConfig({ rounds: 5, guessSeconds: 30, categories: ['дичь'] }, c).guessSeconds).toBe(60)
   })
 
   it('needs 2+ players and items to start', () => {
@@ -315,5 +317,16 @@ describe('real data', () => {
       if (i.image) expect(i.image).toBe(`/prices/${i.id}.webp`)
     }
     for (const c of PRICE_CATEGORIES) expect(items.some((i) => i.category === c)).toBe(true)
+  })
+})
+
+describe('timers', () => {
+  it('gives 60 s to answer by default and a 12 s results pause', () => {
+    let s = start()
+    expect(s.deadline).toBe(clock + 60_000)
+    s = answer(s, { anna: 1, boris: 1, vera: 1 })
+    expect(s.phase).toBe('reveal')
+    expect(s.deadline).toBe(clock + 12_000)
+    expect(start({ guessSeconds: 90 }).deadline).toBe(clock + 90_000)
   })
 })

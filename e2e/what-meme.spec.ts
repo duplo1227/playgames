@@ -95,6 +95,8 @@ test('Что за мем?: situation, pick, anonymous vote, reveal, win by point
     await expect(boris!.page.getByTestId('wm-round-winner')).toContainText('Лучший ответ')
     await expect(anna!.page.getByTestId('wm-result').first()).toContainText('Борис')
     await anna!.page.getByTestId('wm-next').click()
+    // Wait until the next round or the final screen is up before re-checking the loop condition.
+    await expect(anna!.page.getByTestId('wm-pick').or(anna!.page.getByTestId('wm-game-end'))).toBeVisible()
   }
 
   expect(rounds).toBe(2) // 3 votes a round → 6 ≥ 5

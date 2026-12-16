@@ -5,9 +5,9 @@ export type PriceCategory = (typeof PRICE_CATEGORIES)[number]
 
 /** Items per game; the highest total after the last one wins. */
 export const GP_ROUNDS = [5, 10, 15] as const
-export const GP_GUESS_SECONDS = [20, 30, 45] as const
+export const GP_GUESS_SECONDS = [40, 60, 90] as const
 /** Pause on the reveal screen before the next item (the host can skip it). */
-export const GP_REVEAL_SECONDS = 6
+export const GP_REVEAL_SECONDS = 12
 /** A guess within ±2% of the price is a bullseye: full points. */
 export const GP_BULLSEYE = 0.02
 /** Points for a perfect guess. */
@@ -46,7 +46,7 @@ export interface GuessPriceConfig {
 
 export const DEFAULT_GUESS_PRICE_CONFIG: GuessPriceConfig = {
   rounds: 10,
-  guessSeconds: 30,
+  guessSeconds: 60,
   categories: [...PRICE_CATEGORIES],
 }
 

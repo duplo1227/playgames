@@ -122,7 +122,7 @@ export function handleConfigAction(
     next.rounds = patch.rounds as number
   }
   if ('guessSeconds' in patch) {
-    if (!GP_GUESS_SECONDS.includes(patch.guessSeconds as never)) throw new GameError('Время на ответ: 20, 30 или 45 секунд')
+    if (!GP_GUESS_SECONDS.includes(patch.guessSeconds as never)) throw new GameError(`Время на ответ: ${GP_GUESS_SECONDS.join(', ')} секунд`)
     next.guessSeconds = patch.guessSeconds as number
   }
   if ('categories' in patch) {
