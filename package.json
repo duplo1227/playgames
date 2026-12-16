@@ -11,7 +11,9 @@
     "typecheck": "nuxt typecheck",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "memes:import": "node scripts/import-memes.mjs",
+    "memes:rename": "node scripts/rename-raw.mjs"
   },
   "dependencies": {
     "engine.io": "^6.6.13",
@@ -26,6 +28,8 @@
     "@playwright/test": "^1.66.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/qrcode": "^1.5.6",
+    "ffmpeg-static": "^5.3.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12",

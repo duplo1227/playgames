@@ -10,6 +10,8 @@ const connected = ref(false)
 /** Room this tab wants to be in; used to rejoin after reconnects. */
 const activeCode = ref<string | null>(null)
 const lostRoom = ref<string | null>(null)
+/** serverTime ≈ Date.now() + clockOffset. */
+const clockOffset = ref(0)
 
 function getSocket(): Socket {
   if (socket) return socket
@@ -30,6 +32,7 @@ function getSocket(): Socket {
   })
   socket.on('disconnect', () => (connected.value = false))
   socket.on('room:state', (view: RoomView) => {
+    clockOffset.value = view.serverNow - Date.now()
     if (view.code === activeCode.value) room.value = view
   })
   socket.on('toast', (t: ToastMessage) => push(t.text, t.kind))
@@ -119,5 +122,7 @@ export function useHub() {
 
   if (import.meta.client) getSocket()
 
-  return { room, connected, lostRoom, call, run, create, join, leave, forget }
+  const serverNow = () => Date.now() + clockOffset.value
+
+  return { room, connected, lostRoom, call, run, create, join, leave, forget, serverNow }
 }

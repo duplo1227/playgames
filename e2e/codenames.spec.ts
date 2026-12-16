@@ -115,7 +115,7 @@ test('four players play a full Codenames match; operatives never see the key', a
   await giveClue(spymaster[starting], 'Альфа', '2')
   await expect(operative[starting].getByTestId('end-turn')).toBeDisabled()
   await guess(operative[starting], cardsOf(starting)[0]!)
-  await expect(operative[starting].getByTestId('guesses-left')).toContainText('2')
+  await expect(operative[starting].getByTestId('guesses-left')).toContainText('1')
   await operative[starting].getByTestId('end-turn').click()
 
   // Turn 2: the other team hits a neutral card; the turn passes back.

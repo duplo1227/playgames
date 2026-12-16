@@ -4,6 +4,10 @@ import type { PublicPlayer, RoomView } from '#shared/types/hub'
 import { GAME_METAS } from '#shared/games'
 import CodenamesLobby from '~/components/games/codenames/CodenamesLobby.vue'
 import CodenamesBoard from '~/components/games/codenames/CodenamesBoard.vue'
+import MemeBattleLobby from '~/components/games/meme-battle/MemeBattleLobby.vue'
+import MemeBattleBoard from '~/components/games/meme-battle/MemeBattleBoard.vue'
+import WhatMemeLobby from '~/components/games/what-meme/WhatMemeLobby.vue'
+import WhatMemeBoard from '~/components/games/what-meme/WhatMemeBoard.vue'
 
 /** What the hub hands to a game's lobby-settings and board components. */
 export interface GameApi {
@@ -30,6 +34,8 @@ export interface ClientGame {
 
 const COMPONENTS: Record<string, Pick<ClientGame, 'Lobby' | 'Board'>> = {
   codenames: { Lobby: CodenamesLobby, Board: CodenamesBoard },
+  'meme-battle': { Lobby: MemeBattleLobby, Board: MemeBattleBoard },
+  'what-meme': { Lobby: WhatMemeLobby, Board: WhatMemeBoard },
 }
 
 export const CLIENT_GAMES: ClientGame[] = GAME_METAS.flatMap((meta) => {

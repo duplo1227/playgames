@@ -14,6 +14,8 @@ export default defineNuxtConfig({
   },
   vite: {
     plugins: [tailwindcss()],
+    // Pre-bundled so the first dev page load doesn't trigger a reload.
+    optimizeDeps: { include: ['socket.io-client', 'qrcode'] },
   },
   app: {
     head: {

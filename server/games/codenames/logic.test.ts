@@ -41,6 +41,7 @@ const ctx = (over: Partial<GameContext> = {}): GameContext => ({
   players,
   hostId: 'rs',
   rng: seeded(42),
+  now: 0,
   ...over,
 })
 
@@ -156,7 +157,7 @@ describe('clues', () => {
     const s2 = act(s, spy(t), { type: 'clue', word: ' Море ', number: 2 })
     expect(s2.phase).toBe('guess')
     expect(s2.clue).toMatchObject({ word: 'Море', number: 2, team: t })
-    expect(s2.guessesLeft).toBe(3)
+    expect(s2.guessesLeft).toBe(2)
     expect(s2.log.at(-1)).toMatchObject({ kind: 'clue', word: 'Море' })
     expect(() => act(s2, spy(t), { type: 'clue', word: 'Ещё', number: 1 })).toThrow(/уже дана/)
   })
@@ -183,9 +184,10 @@ describe('clues', () => {
 })
 
 describe('guessing', () => {
-  it('own card keeps the turn and spends a guess; limit is number + 1', () => {
-    let s = clue(newGame(), 1)
+  it('own card keeps the turn and spends a guess; limit is exactly the clue number', () => {
+    let s = clue(newGame(), 2)
     const t = s.turn
+    expect(s.guessesLeft).toBe(2)
     s = act(s, op(t), { type: 'guess', index: indexOf(s, t) })
     expect(s.turn).toBe(t)
     expect(s.guessesLeft).toBe(1)
@@ -194,6 +196,15 @@ describe('guessing', () => {
     expect(s.turn).toBe(other(t))
     expect(s.phase).toBe('clue')
     expect(s.log.at(-1)).toMatchObject({ kind: 'end-turn', reason: 'limit' })
+    expect(s.guessesMade).toBe(0)
+  })
+
+  it('clue 1 allows exactly one guess', () => {
+    let s = clue(newGame(), 1)
+    const t = s.turn
+    s = act(s, op(t), { type: 'guess', index: indexOf(s, t) })
+    expect(s.turn).toBe(other(t))
+    expect(s.log.filter((e) => e.kind === 'guess')).toHaveLength(1)
   })
 
   it('neutral passes the turn', () => {

@@ -30,6 +30,8 @@ export interface RoomView {
   /** getPlayerView output for this player while playing. */
   game: unknown | null
   finished: boolean
+  /** Server clock when this view was built, to correct client countdowns. */
+  serverNow: number
 }
 
 export type Ack<T = unknown> = { ok: true; data: T } | { ok: false; error: string }

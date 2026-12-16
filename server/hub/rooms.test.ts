@@ -1,6 +1,10 @@
-import { beforeEach, describe, expect, it } from 'vitest'
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest'
 import { GameError } from '../../shared/types/game'
 import type { CodenamesConfig } from '../../shared/types/codenames'
+import type { MemeBattleView } from '../../shared/types/meme-battle'
 import { RoomManager, type Player, type Room } from './rooms'
 
 let rooms: RoomManager
@@ -101,5 +105,55 @@ describe('kick', () => {
   it('an unknown player id is an error', () => {
     expect(() => rooms.kick(room, host.id, 'nobody')).toThrow('Игрок не найден')
     expect(() => rooms.kick(room, host.id, 42)).toThrow('Игрок не найден')
+  })
+})
+
+describe('game hooks: timers and leaving (Мем-баттл)', () => {
+  let dir: string
+  let clock: number
+  const prevEnv = process.env.MEME_LIBRARY
+
+  beforeAll(() => {
+    dir = mkdtempSync(join(tmpdir(), 'memes-'))
+    const items = Array.from({ length: 60 }, (_, i) => ({ id: `abcdef${String(i).padStart(4, '0')}`, kind: 'meme', category: null, width: 1, height: 1 }))
+    writeFileSync(join(dir, 'manifest.json'), JSON.stringify({ version: 1, items }))
+    process.env.MEME_LIBRARY = dir
+  })
+  afterAll(() => {
+    if (prevEnv === undefined) delete process.env.MEME_LIBRARY
+    else process.env.MEME_LIBRARY = prevEnv
+    rmSync(dir, { recursive: true, force: true })
+  })
+  beforeEach(() => {
+    clock = 1000
+    rooms = new RoomManager(() => clock, () => 0.5)
+    ;({ room, player: host } = rooms.create('meme-battle', 'Анна'))
+    rooms.connect(room, host, 's-host')
+  })
+
+  it('exposes the pick deadline and auto-picks on tick', () => {
+    joinOnline('Борис')
+    joinOnline('Вера')
+    rooms.start(room, host.id)
+    const deadline = rooms.deadline(room)!
+    expect(deadline).toBe(1000 + 45_000)
+    expect(rooms.tick(room)).toBe(false)
+    clock = deadline
+    expect(rooms.tick(room)).toBe(true)
+    expect((rooms.view(room, host.id).game as MemeBattleView).phase).toBe('byes')
+  })
+
+  it('a player leaving mid-pick is not waited for', () => {
+    const boris = joinOnline('Борис')
+    joinOnline('Вера')
+    joinOnline('Глеб')
+    rooms.start(room, host.id)
+    for (const p of room.players.filter((p) => p.name !== 'Глеб')) {
+      const hand = (rooms.view(room, p.id).game as MemeBattleView).hand!
+      rooms.action(room, p.id, { type: 'pick', memeIds: [hand[0]] })
+    }
+    expect((rooms.view(room, boris.id).game as MemeBattleView).phase).toBe('pick')
+    rooms.leave(room, room.players.find((p) => p.name === 'Глеб')!.id)
+    expect((rooms.view(room, boris.id).game as MemeBattleView).phase).not.toBe('pick')
   })
 })

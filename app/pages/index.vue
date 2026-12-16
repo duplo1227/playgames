@@ -17,7 +17,6 @@ const modalOpen = computed({
 
 const soon = [
   { name: 'Ассоциации', icon: '💡', description: 'Объясни слово, не называя его' },
-  { name: 'Детектор лжи', icon: '🤥', description: 'Два факта правдивы, один — нет' },
 ]
 
 async function create(name: string) {
@@ -84,7 +83,7 @@ function joinByCode() {
         >
           <div class="relative grid h-36 place-items-center overflow-hidden bg-[var(--accent)]">
             <div class="absolute inset-0 grid grid-cols-5 gap-1.5 p-3 opacity-25">
-              <span v-for="i in 15" :key="i" class="rounded-md" :class="i % 3 === 0 ? 'bg-[#2f74e0]' : i % 4 === 0 ? 'bg-ink' : 'bg-white'" />
+              <span v-for="i in 15" :key="i" class="rounded-md" :class="i % 4 === 0 ? 'bg-ink' : 'bg-white'" />
             </div>
             <span class="relative text-6xl drop-shadow transition group-hover:scale-110">{{ g.meta.icon }}</span>
           </div>

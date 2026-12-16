@@ -1,7 +1,8 @@
 import type { Server, Socket } from 'socket.io'
 import { GameError } from '../../shared/types/game'
 import type { Ack, JoinResult, ToastKind } from '../../shared/types/hub'
-import { RoomManager, type Room } from './rooms'
+import type { Room, RoomManager } from './rooms'
+import { rooms as sharedRooms } from './instance'
 
 /** Delay before announcing that someone went offline (hides quick page refreshes). */
 const OFFLINE_NOTICE_DELAY = 5_000
@@ -16,11 +17,37 @@ type AckFn = (res: Ack) => void
 
 const channel = (code: string) => `room:${code}`
 
-export function registerHub(io: Server, rooms = new RoomManager()) {
+export function registerHub(io: Server, rooms: RoomManager = sharedRooms) {
   /** Players we told everyone are offline, so we can say they're back. */
   const announcedOffline = new Set<string>()
+  /** One pending game timer per room. */
+  const timers = new Map<string, ReturnType<typeof setTimeout>>()
+
+  /** (Re)arm the room's game timer from the game's next deadline. */
+  function schedule(room: Room) {
+    clearTimeout(timers.get(room.code))
+    timers.delete(room.code)
+    if (!rooms.rooms.has(room.code)) return
+    const at = rooms.deadline(room)
+    if (at === null) return
+    const delay = Math.max(0, at - Date.now()) + 15
+    timers.set(
+      room.code,
+      setTimeout(() => {
+        timers.delete(room.code)
+        if (!rooms.rooms.has(room.code)) return
+        try {
+          rooms.tick(room)
+        } catch (err) {
+          console.error('[hub] tick', err)
+        }
+        broadcast(room)
+      }, delay),
+    )
+  }
 
   function broadcast(room: Room) {
+    schedule(room)
     const ids = io.sockets.adapter.rooms.get(channel(room.code))
     if (!ids) return
     for (const sid of ids) {

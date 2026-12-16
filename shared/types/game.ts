@@ -2,7 +2,9 @@
  * Generic contract between the hub and an individual game.
  *
  * Every function here must be pure: no I/O, no timers, no global state.
- * Randomness is injected via `ctx.rng` so tests can be deterministic.
+ * Randomness (`ctx.rng`) and time (`ctx.now`) are injected so tests are deterministic.
+ * Games with timers store deadlines in their state; the hub calls `tick` when
+ * `nextDeadline` passes.
  * Invalid actions must throw `GameError` with a user-facing (Russian) message.
  */
 
@@ -20,6 +22,8 @@ export interface GameContext {
   hostId: string
   /** Random number generator in [0, 1). */
   rng: () => number
+  /** Current time, ms since epoch. */
+  now: number
 }
 
 export class GameError extends Error {
@@ -64,12 +68,21 @@ export interface GameModule<State, Action, Config> extends GameMeta {
   handleAction(state: State, playerId: string, action: unknown, ctx: GameContext): State
 
   /** Everything this player is allowed to see. Must never leak hidden info. */
-  getPlayerView(state: State, playerId: string): unknown
+  getPlayerView(state: State, playerId: string, ctx: GameContext): unknown
 
   isFinished(state: State): boolean
 
   /** Optional short public text (toast) describing what an action did. */
   describeAction?(prev: State, next: State, playerId: string): string | null
+
+  /** Earliest time (ms) at which `tick` should run, or null if nothing is pending. */
+  nextDeadline?(state: State): number | null
+
+  /** Advance timed phases whose deadline has passed (ctx.now). */
+  tick?(state: State, ctx: GameContext): State
+
+  /** A player left the room (left or was kicked) while the game was running. */
+  onPlayerLeave?(state: State, playerId: string, ctx: GameContext): State
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

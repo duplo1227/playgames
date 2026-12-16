@@ -72,6 +72,7 @@ export class RoomManager {
       players: room.players.map((p) => ({ id: p.id, name: p.name, connected: p.sockets.size > 0 })),
       hostId: room.hostId,
       rng: this.rng,
+      now: this.now(),
     }
   }
 
@@ -173,11 +174,15 @@ export class RoomManager {
     const player = this.player(room, playerId)
     room.players = room.players.filter((p) => p.id !== playerId)
     if (room.players.length === 0) {
-      this.rooms.delete(room.code)
+      this.deleteRoom(room)
       return player
     }
     if (room.hostId === playerId) this.passHost(room)
     this.normalize(room)
+    const game = this.game(room)
+    if (room.state && game.onPlayerLeave) {
+      room.state = game.onPlayerLeave(room.state, playerId, this.ctx(room))
+    }
     if (room.players.every((p) => p.sockets.size === 0)) room.emptySince ??= this.now()
     return player
   }
@@ -275,6 +280,27 @@ export class RoomManager {
     return game.describeAction?.(prev, room.state, playerId) ?? null
   }
 
+
+  // ---------- timers ----------
+
+  /** When the game next needs a tick, or null. */
+  deadline(room: Room): number | null {
+    return room.state ? (this.game(room).nextDeadline?.(room.state) ?? null) : null
+  }
+
+  /** Run the game's timer step. Returns true if the state changed. */
+  tick(room: Room): boolean {
+    const game = this.game(room)
+    if (!room.state || !game.tick) return false
+    const prev = room.state
+    room.state = game.tick(prev, this.ctx(room))
+    return room.state !== prev
+  }
+
+  deleteRoom(room: Room) {
+    this.rooms.delete(room.code)
+  }
+
   view(room: Room, playerId: string): RoomView {
     const game = this.game(room)
     return {
@@ -292,8 +318,9 @@ export class RoomManager {
       status: room.state ? 'playing' : 'lobby',
       config: room.config,
       startError: this.startError(room),
-      game: room.state ? game.getPlayerView(room.state, playerId) : null,
+      game: room.state ? game.getPlayerView(room.state, playerId, this.ctx(room)) : null,
       finished: room.state ? game.isFinished(room.state) : false,
+      serverNow: this.now(),
     }
   }
 
@@ -305,7 +332,7 @@ export class RoomManager {
     const changed: { room: Room; host: Player }[] = []
     for (const room of [...this.rooms.values()]) {
       if (room.emptySince !== null && now - room.emptySince >= EMPTY_ROOM_TTL) {
-        this.rooms.delete(room.code)
+        this.deleteRoom(room)
         continue
       }
       const host = room.players.find((p) => p.id === room.hostId)

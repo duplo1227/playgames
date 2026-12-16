@@ -52,8 +52,9 @@ function spymasterOf(seats: Record<string, Seat>, team: Team): string | undefine
   return Object.keys(seats).find((id) => seats[id]!.team === team && seats[id]!.role === 'spymaster')
 }
 
+/** Operatives may open exactly as many cards as the clue number (house rule: no bonus guess). 0 and ∞ = no limit. */
 function guessLimit(n: ClueNumber): number | null {
-  return n === 'inf' || n === 0 ? null : n + 1
+  return n === 'inf' || n === 0 ? null : n
 }
 
 /** Validate a clue word. Returns the cleaned word or throws. */
