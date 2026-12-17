@@ -1,0 +1,1171 @@
+[
+  {
+    "id": "t001",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Самая кринжовая вещь, которую ты делал(а) ради лайков?"
+  },
+  {
+    "id": "t002",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Кого из присутствующих ты взял(а) бы на необитаемый остров, а кого точно нет?"
+  },
+  {
+    "id": "t003",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "На что ты потратил(а) деньги тупее всего за этот год?"
+  },
+  {
+    "id": "t004",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Покажи последние 3 запроса в истории поиска. Без удаления!"
+  },
+  {
+    "id": "t005",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Самое стыдное сообщение, отправленное не тому человеку?"
+  },
+  {
+    "id": "t006",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Кто из компании хуже всех готовит? Назови имя."
+  },
+  {
+    "id": "t007",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какую самую большую ложь ты сказал(а) родителям?"
+  },
+  {
+    "id": "t008",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какую свою привычку ты скрываешь от всех?"
+  },
+  {
+    "id": "t009",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Кому из нас ты дал(а) бы свой телефон без пароля на час, а кому никогда?"
+  },
+  {
+    "id": "t010",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Что ты на самом деле думаешь о стиле одежды человека слева?"
+  },
+  {
+    "id": "t011",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Самое глупое, что ты делал(а) на тусе?"
+  },
+  {
+    "id": "t012",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Чей контакт у тебя подписан смешнее всего? Покажи."
+  },
+  {
+    "id": "t013",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какой самый стыдный трек в твоём плейлисте? Включи его."
+  },
+  {
+    "id": "t014",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Ты когда-нибудь делал(а) вид, что не заметил(а) знакомого на улице? Кого?"
+  },
+  {
+    "id": "t015",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "О чём ты врёшь чаще всего?"
+  },
+  {
+    "id": "t016",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Самый неловкий момент на свидании в твоей жизни?"
+  },
+  {
+    "id": "t017",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Кто из компании первым женится или выйдет замуж и почему?"
+  },
+  {
+    "id": "t018",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Сколько у тебя непрочитанных в Телеграме прямо сейчас? Покажи."
+  },
+  {
+    "id": "t019",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "С кем из присутствующих ты поменялся(лась) бы жизнями на неделю?"
+  },
+  {
+    "id": "t020",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Ты когда-нибудь читал(а) чужую переписку?"
+  },
+  {
+    "id": "t021",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Когда ты последний раз притворялся(лась) больным(ой), чтобы куда-то не идти?"
+  },
+  {
+    "id": "t022",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Когда ты последний раз заходил(а) на страницу бывшего или бывшей?"
+  },
+  {
+    "id": "t023",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Кто в компании самый жадный? Честно."
+  },
+  {
+    "id": "t024",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какая твоя привычка больше всего бесит других, как ты думаешь?"
+  },
+  {
+    "id": "t025",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Что бы ты сделал(а), если бы на день стал(а) невидимым(ой)?"
+  },
+  {
+    "id": "t026",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какой самый странный сон тебе снился про кого-то из нас?"
+  },
+  {
+    "id": "t027",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какое приложение ты бы удалил(а) первым, если бы мама проверила твой телефон?"
+  },
+  {
+    "id": "t028",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Кого из присутствующих ты бы позвал(а) прятать труп?"
+  },
+  {
+    "id": "t029",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Самое нелепое, из-за чего ты плакал(а)?"
+  },
+  {
+    "id": "t030",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какую вещь ты до сих пор не вернул(а) кому-то из нас?"
+  },
+  {
+    "id": "t031",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какое твоё самое большое разочарование в этом году?"
+  },
+  {
+    "id": "t032",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Если бы тебе платили $1000 за каждую секунду, сколько бы ты продержался(лась) без телефона?"
+  },
+  {
+    "id": "t033",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Какой самый тупой спор ты выиграл(а) или проиграл(а)?"
+  },
+  {
+    "id": "t034",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Чью сторис ты смотришь, но никогда не лайкаешь?"
+  },
+  {
+    "id": "t035",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Что ты сделал(а) бы с миллионом долларов в первые 24 часа?"
+  },
+  {
+    "id": "t036",
+    "type": "truth",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Кто из присутствующих лучше всех врёт?"
+  },
+  {
+    "id": "t037",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Был(а) ли ты когда-нибудь влюблён(а) в кого-то из присутствующих?"
+  },
+  {
+    "id": "t038",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Самый неудачный подкат, который ты использовал(а)?"
+  },
+  {
+    "id": "t039",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Самое смелое сообщение, которое ты кому-то отправлял(а)?"
+  },
+  {
+    "id": "t040",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Кто из присутствующих, по-твоему, самый привлекательный? Кроме своей пары."
+  },
+  {
+    "id": "t041",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Какой самый странный тип людей тебе нравится?"
+  },
+  {
+    "id": "t042",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Ты когда-нибудь общался(лась) с двумя одновременно?"
+  },
+  {
+    "id": "t043",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Кого из бывших ты бы вернул(а) на одно свидание, если бы никто не узнал?"
+  },
+  {
+    "id": "t044",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Самое безумное место, где ты целовался(лась)?"
+  },
+  {
+    "id": "t045",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Кто из компании, по-твоему, самый ревнивый?"
+  },
+  {
+    "id": "t046",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Что тебе в последний раз снилось такое, что стыдно рассказать? Расскажи хотя бы половину."
+  },
+  {
+    "id": "t047",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "На кого из друзей твоей пары ты обращал(а) внимание?"
+  },
+  {
+    "id": "t048",
+    "type": "truth",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Твой самый стыдный опыт в Тиндере?"
+  },
+  {
+    "id": "t049",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Что тебя впервые зацепило в партнёре?"
+  },
+  {
+    "id": "t050",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Какая привычка партнёра бесит тебя больше всего?"
+  },
+  {
+    "id": "t051",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Кто из вас первым написал? И что именно?"
+  },
+  {
+    "id": "t052",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Ты когда-нибудь делал(а) вид, что тебе понравился подарок партнёра?"
+  },
+  {
+    "id": "t053",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Кто из вас чаще неправ, но не признаёт?"
+  },
+  {
+    "id": "t054",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Что ты втайне ешь или смотришь, когда партнёра нет дома?"
+  },
+  {
+    "id": "t055",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Из-за чего была ваша самая глупая ссора?"
+  },
+  {
+    "id": "t056",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Оцени готовку партнёра от 1 до 10. Честно."
+  },
+  {
+    "id": "t057",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Как подписан партнёр у тебя в телефоне? Покажи."
+  },
+  {
+    "id": "t058",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Если бы партнёр был животным, то каким?"
+  },
+  {
+    "id": "t059",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Что бы ты поменял(а) в вашем первом свидании?"
+  },
+  {
+    "id": "t060",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Что в тебе бесит партнёра больше всего, как ты думаешь? Партнёр, подтверди."
+  },
+  {
+    "id": "t061",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Кто из вас дольше собирается? Назовите оба одновременно на счёт три."
+  },
+  {
+    "id": "t062",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Какая черта партнёра тебе нравилась сначала, а теперь бесит?"
+  },
+  {
+    "id": "t063",
+    "type": "truth",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Когда ты понял(а), что это серьёзно?"
+  },
+  {
+    "id": "t064",
+    "type": "truth",
+    "audience": "couples",
+    "level": "hot",
+    "offline": false,
+    "text": "Что тебе больше всего нравится во внешности партнёра?"
+  },
+  {
+    "id": "t065",
+    "type": "truth",
+    "audience": "couples",
+    "level": "hot",
+    "offline": false,
+    "text": "Самый романтичный момент с партнёром, о котором никто не знает?"
+  },
+  {
+    "id": "t066",
+    "type": "truth",
+    "audience": "couples",
+    "level": "hot",
+    "offline": false,
+    "text": "О чём ты мечтаешь, но стесняешься попросить у партнёра? Можно намёком."
+  },
+  {
+    "id": "t067",
+    "type": "truth",
+    "audience": "couples",
+    "level": "hot",
+    "offline": false,
+    "text": "Ты когда-нибудь ревновал(а) партнёра к кому-то из присутствующих?"
+  },
+  {
+    "id": "t068",
+    "type": "truth",
+    "audience": "couples",
+    "level": "hot",
+    "offline": false,
+    "text": "Какой комплимент от партнёра ты помнишь до сих пор?"
+  },
+  {
+    "id": "d069",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Изобрази кого-то из присутствующих, остальные угадывают кого"
+  },
+  {
+    "id": "d070",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Станцуй 30 секунд под песню, которую выберет игрок справа"
+  },
+  {
+    "id": "d071",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Покажи всем последние 5 фото в галерее"
+  },
+  {
+    "id": "d072",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Позвони другу и спой ему «С днём рождения», даже если у него не ДР"
+  },
+  {
+    "id": "d073",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Сделай 15 приседаний и расскажи анекдот одновременно"
+  },
+  {
+    "id": "d074",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Прочитай последнее сообщение от мамы вслух голосом диктора новостей"
+  },
+  {
+    "id": "d075",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Прорекламируй любой предмет рядом с тобой, как в телемагазине, 30 секунд"
+  },
+  {
+    "id": "d076",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "До своего следующего хода говори только вопросами"
+  },
+  {
+    "id": "d077",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Сделай каждому игроку искренний комплимент"
+  },
+  {
+    "id": "d078",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Без слов изобрази своё утро понедельника"
+  },
+  {
+    "id": "d079",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Отправь в общий чат компании голосовое, где ты поёшь любой припев"
+  },
+  {
+    "id": "d080",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Покажи экранное время за неделю"
+  },
+  {
+    "id": "d081",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Дай игрокам 1 минуту полистать твою ленту TikTok или Reels"
+  },
+  {
+    "id": "d082",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": true,
+    "text": "Пройдись по комнате как модель на подиуме"
+  },
+  {
+    "id": "d083",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Изобрази животное, которое выберут игроки, 15 секунд"
+  },
+  {
+    "id": "d084",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Расскажи, как ты познакомился(лась) с игроком справа, но в жанре фильма ужасов"
+  },
+  {
+    "id": "d085",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Напиши родителям «я вас очень люблю» и покажи ответ"
+  },
+  {
+    "id": "d086",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Сделай 10 отжиманий"
+  },
+  {
+    "id": "d087",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": true,
+    "text": "Отдай телефон игроку слева на минуту: он ставит тебе любые обои на час"
+  },
+  {
+    "id": "d088",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Говори 1 минуту на выдуманном языке, остальные «переводят»"
+  },
+  {
+    "id": "d089",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Объясни, как работает холодильник, голосом профессора"
+  },
+  {
+    "id": "d090",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Стой в планке, пока игроки задают тебе 3 вопроса"
+  },
+  {
+    "id": "d091",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": true,
+    "text": "Съешь дольку лимона, не поморщившись"
+  },
+  {
+    "id": "d092",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Прочитай последнее отправленное тобой сообщение с интонацией Шекспира"
+  },
+  {
+    "id": "d093",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Покажи, как ты поёшь в душе"
+  },
+  {
+    "id": "d094",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Поставь на аватарку в Телеграме фото, которое выберут игроки, на 1 час"
+  },
+  {
+    "id": "d095",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Изобрази, как ты открываешь банку огурцов, которая не открывается"
+  },
+  {
+    "id": "d096",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Расскажи стих из школы, как будто это рэп-баттл"
+  },
+  {
+    "id": "d097",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Сделай селфи с самым страшным лицом и отправь в общий чат компании"
+  },
+  {
+    "id": "d098",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Назови 10 марок машин за 15 секунд"
+  },
+  {
+    "id": "d099",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Говори с закрытым носом до следующего хода"
+  },
+  {
+    "id": "d100",
+    "type": "dare",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Изобрази сцену из любого фильма, остальные угадывают"
+  },
+  {
+    "id": "d101",
+    "type": "dare",
+    "audience": "all",
+    "level": "hot",
+    "offline": true,
+    "text": "Шёпотом скажи игроку справа самый неожиданный комплимент"
+  },
+  {
+    "id": "d102",
+    "type": "dare",
+    "audience": "all",
+    "level": "hot",
+    "offline": true,
+    "text": "Станцуй медленный танец с игроком, которого выберут остальные"
+  },
+  {
+    "id": "d103",
+    "type": "dare",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Изобрази свой лучший подкат на игроке слева"
+  },
+  {
+    "id": "d104",
+    "type": "dare",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Покажи последнюю переписку с кем угодно, кроме мамы. Игроки выбирают с кем"
+  },
+  {
+    "id": "d105",
+    "type": "dare",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Сделай самый соблазнительный взгляд в камеру и держи 5 секунд"
+  },
+  {
+    "id": "d106",
+    "type": "dare",
+    "audience": "all",
+    "level": "hot",
+    "offline": true,
+    "text": "Отдай телефон компании: они пишут одну фразу в чат с твоим лучшим другом"
+  },
+  {
+    "id": "d107",
+    "type": "dare",
+    "audience": "all",
+    "level": "hot",
+    "offline": false,
+    "text": "Изобрази, как ты флиртуешь в баре"
+  },
+  {
+    "id": "d108",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Сделайте с партнёром парное селфи в самой странной позе"
+  },
+  {
+    "id": "d109",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": true,
+    "text": "Сделай партнёру массаж плеч 1 минуту"
+  },
+  {
+    "id": "d110",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Опиши партнёра тремя словами, без «милый» и «красивый»"
+  },
+  {
+    "id": "d111",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Признайся партнёру в любви, как в мексиканском сериале"
+  },
+  {
+    "id": "d112",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Спой партнёру серенаду, хотя бы куплет"
+  },
+  {
+    "id": "d113",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": true,
+    "text": "Станцуйте медленный танец 30 секунд"
+  },
+  {
+    "id": "d114",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Нарисуй портрет партнёра за 30 секунд и покажи всем"
+  },
+  {
+    "id": "d115",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": true,
+    "text": "Поменяйтесь с партнёром телефонами на 2 минуты"
+  },
+  {
+    "id": "d116",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Изобрази партнёра, когда он(а) голодный(ая)"
+  },
+  {
+    "id": "d117",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Скажи партнёру 5 комплиментов подряд без пауз"
+  },
+  {
+    "id": "d118",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Изобразите вдвоём, как вы выбираете фильм вечером"
+  },
+  {
+    "id": "d119",
+    "type": "dare",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Покажи всем ваше первое совместное фото"
+  },
+  {
+    "id": "d120",
+    "type": "dare",
+    "audience": "couples",
+    "level": "hot",
+    "offline": true,
+    "text": "Поцелуй партнёра так, как будто вы не виделись год"
+  },
+  {
+    "id": "d121",
+    "type": "dare",
+    "audience": "couples",
+    "level": "hot",
+    "offline": true,
+    "text": "Прошепчи партнёру на ухо, что тебе в нём нравится больше всего"
+  },
+  {
+    "id": "d122",
+    "type": "dare",
+    "audience": "couples",
+    "level": "hot",
+    "offline": false,
+    "text": "Посмотри партнёру в глаза 30 секунд, не засмеявшись"
+  },
+  {
+    "id": "d123",
+    "type": "dare",
+    "audience": "couples",
+    "level": "hot",
+    "offline": true,
+    "text": "Повтори ваш первый поцелуй. Остальные оценивают по 10-балльной шкале"
+  },
+  {
+    "id": "p124",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "До конца игры обращайся ко всем «сударь» и «сударыня»"
+  },
+  {
+    "id": "p125",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "20 приседаний"
+  },
+  {
+    "id": "p126",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Следующие 2 раунда сиди с ложкой во рту"
+  },
+  {
+    "id": "p127",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Игроки дают тебе новое имя до конца игры. Кто назовёт по старому — штраф тебе"
+  },
+  {
+    "id": "p128",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Поставь аватарку, которую выберут игроки, на 24 часа"
+  },
+  {
+    "id": "p129",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Спой «В лесу родилась ёлочка» оперным голосом"
+  },
+  {
+    "id": "p130",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Каждую фразу до следующего хода заканчивай словами «…и это прекрасно»"
+  },
+  {
+    "id": "p131",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Твой телефон лежит экраном вверх до конца игры"
+  },
+  {
+    "id": "p132",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": true,
+    "text": "Обними каждого игрока"
+  },
+  {
+    "id": "p133",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Изобрази курицу 15 секунд"
+  },
+  {
+    "id": "p134",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Сделай глоток своего напитка с оттопыренным мизинцем и тостом в стихах"
+  },
+  {
+    "id": "p135",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Минус 2 очка",
+    "points": -2
+  },
+  {
+    "id": "p136",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Выпей стакан воды залпом"
+  },
+  {
+    "id": "p137",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Следующий раунд ты отвечаешь сразу и на правду, и на действие"
+  },
+  {
+    "id": "p138",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Расскажи, кто тебе нравился в школе"
+  },
+  {
+    "id": "p139",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Говори шёпотом до своего следующего хода"
+  },
+  {
+    "id": "p140",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Покажи свою самую старую фотку в галерее"
+  },
+  {
+    "id": "p141",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Нарисуй себе ручкой усы на руке и покажи всем"
+  },
+  {
+    "id": "p142",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Изобрази гимнастку, которая получает золото на Олимпиаде"
+  },
+  {
+    "id": "p143",
+    "type": "penalty",
+    "audience": "all",
+    "level": "light",
+    "offline": false,
+    "text": "Сделай 30-секундную рекламу самого себя"
+  },
+  {
+    "id": "p144",
+    "type": "penalty",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Партнёр придумывает тебе задание. Отказаться нельзя"
+  },
+  {
+    "id": "p145",
+    "type": "penalty",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "Скажи партнёру «ты всегда прав(а)», с серьёзным лицом, 3 раза"
+  },
+  {
+    "id": "p146",
+    "type": "penalty",
+    "audience": "couples",
+    "level": "light",
+    "offline": false,
+    "text": "До конца игры партнёр выбирает, что ты отвечаешь на «правду»"
+  }
+]
