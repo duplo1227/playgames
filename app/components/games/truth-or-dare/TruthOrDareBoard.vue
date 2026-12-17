@@ -62,6 +62,8 @@ async function endGame() {
           :active-id="view.activeId"
           :spin-no="view.spinNo"
           :spinning="view.phase === 'spin'"
+          :from-id="view.last?.playerId ?? null"
+          :deadline="view.deadline"
           :me-id="me.id"
         />
         <p v-if="view.phase === 'spin'" class="mt-3 text-center text-xl font-black" aria-live="polite">Крутим бутылочку… 🍾</p>

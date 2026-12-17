@@ -12,13 +12,40 @@ const props = defineProps<{
   activeId: string | null
   spinNo: number
   spinning: boolean
+  /** Who the bottle pointed at before this spin (it starts from there). */
+  fromId: string | null
+  /** When the spin ends (server clock). */
+  deadline: number | null
   meId: string
 }>()
+const { serverNow } = useHub()
 
 const n = computed(() => Math.max(1, props.ring.length))
 const angleOf = (i: number) => (360 / n.value) * i
 const activeIndex = computed(() => props.ring.findIndex((p) => p.playerId === props.activeId))
-const rotation = computed(() => props.spinNo * 360 * 4 + (activeIndex.value >= 0 ? angleOf(activeIndex.value) : 0))
+const seatAngle = (id: string | null) => {
+  const i = props.ring.findIndex((p) => p.playerId === id)
+  return i >= 0 ? angleOf(i) : 0
+}
+const rotation = computed(() => props.spinNo * 360 * 4 + seatAngle(props.activeId))
+
+/*
+ * The board hides the bottle while a card is shown, so it mounts again for every spin already
+ * pointing at the new player. Start it at the previous player instead, then turn to the target
+ * on the next frame so the CSS transition has something to animate.
+ */
+const shown = ref(props.spinning ? (props.spinNo - 1) * 360 * 4 + seatAngle(props.fromId) : rotation.value)
+const duration = ref(3.2)
+function spinTo() {
+  // Joined mid-spin (or a slow phone): finish with the server's spin, not after it.
+  const left = props.deadline === null ? 3.2 : (props.deadline - serverNow()) / 1000 - 0.2
+  duration.value = Math.max(0.4, Math.min(3.2, left))
+  shown.value = rotation.value
+}
+onMounted(() => {
+  if (shown.value !== rotation.value) requestAnimationFrame(() => requestAnimationFrame(spinTo))
+})
+watch(rotation, spinTo)
 const seat = (i: number) => {
   const a = (angleOf(i) * Math.PI) / 180
   return { left: `${50 + 41 * Math.sin(a)}%`, top: `${50 - 41 * Math.cos(a)}%` }
@@ -32,7 +59,7 @@ const online = (id: string) => props.players.find((p) => p.id === id)?.connected
     <div class="absolute inset-[14%] rounded-full bg-gradient-to-br from-[#fde7f3] to-[#f3e8ff] ring-2 ring-[#ecd2f2]" />
     <div
       class="bottle absolute left-1/2 top-1/2 h-[46%] w-[15%]"
-      :style="{ transform: `translate(-50%, -50%) rotate(${rotation}deg)` }"
+      :style="{ transform: `translate(-50%, -50%) rotate(${shown}deg)`, transitionDuration: `${duration}s` }"
       aria-hidden="true"
     >
       <svg viewBox="0 0 40 120" class="h-full w-full drop-shadow-md">
@@ -66,7 +93,8 @@ const online = (id: string) => props.players.find((p) => p.id === id)?.connected
 
 <style scoped>
 .bottle {
-  transition: transform 3.2s cubic-bezier(0.17, 0.67, 0.2, 1);
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.17, 0.67, 0.2, 1);
   transform-origin: 50% 50%;
 }
 </style>
