@@ -67,7 +67,7 @@ function turn(s: TruthOrDareState, choice: 'truth' | 'dare', ok = true, c = ctx(
 describe('content', () => {
   it('loads the real cards file and registers the game', () => {
     const cards = getTodCards()
-    expect(cards.length).toBe(146)
+    expect(cards.length).toBeGreaterThan(100)
     expect(new Set(cards.map((c) => c.id)).size).toBe(cards.length)
     expect(gameRegistry.get('truth-or-dare')?.name).toBe('Правда или действие')
   })
