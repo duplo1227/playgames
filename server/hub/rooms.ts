@@ -33,6 +33,8 @@ export interface Room {
   players: Player[]
   config: unknown
   state: unknown | null
+  /** What the current game kind remembers between games in this room (see GameModule.remember). */
+  memory?: unknown
   emptySince: number | null
 }
 
@@ -86,6 +88,18 @@ export class RoomManager {
 
   private requireHost(room: Room, playerId: string) {
     if (room.hostId !== playerId) throw new GameError('Это может сделать только ведущий')
+  }
+
+  /** Before a game state is replaced, let the game keep what it wants for the next one. */
+  private keep(room: Room) {
+    const game = this.game(room)
+    if (room.state && game.remember) room.memory = game.remember(room.state, room.memory)
+  }
+
+  private newGame(room: Room) {
+    this.keep(room)
+    const ctx = this.ctx(room)
+    room.state = this.game(room).init(ctx.players, room.config, { ...ctx, memory: room.memory })
   }
 
   private normalize(room: Room) {
@@ -226,6 +240,7 @@ export class RoomManager {
     if (!game) throw new GameError('Такой игры нет')
     if (game.id === room.gameId) return
     room.gameId = game.id
+    room.memory = undefined
     room.config = structuredClone(game.defaultConfig)
     this.normalize(room)
   }
@@ -248,8 +263,7 @@ export class RoomManager {
     if (room.state && !this.game(room).isFinished(room.state)) throw new GameError('Игра уже идёт')
     const error = this.startError(room)
     if (error) throw new GameError(error)
-    const ctx = this.ctx(room)
-    room.state = this.game(room).init(ctx.players, room.config, ctx)
+    this.newGame(room)
   }
 
   /** "Новая игра": new board with the same teams. */
@@ -258,15 +272,16 @@ export class RoomManager {
     if (!room.state) throw new GameError('Игра ещё не началась')
     const error = this.startError(room)
     if (error) {
+      this.keep(room)
       room.state = null
       throw new GameError(`${error}. Возвращаемся в лобби`)
     }
-    const ctx = this.ctx(room)
-    room.state = this.game(room).init(ctx.players, room.config, ctx)
+    this.newGame(room)
   }
 
   toLobby(room: Room, playerId: string) {
     this.requireHost(room, playerId)
+    this.keep(room)
     room.state = null
   }
 

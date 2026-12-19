@@ -48,8 +48,10 @@ export interface TruthOrDareState {
   choice: TodChoice | null
   card: DrawnCard | null
   penalty: DrawnCard | null
-  /** Card ids drawn this game. A pool repeats only once every card in it is used. */
+  /** Card ids drawn this game: never drawn again in it while the pool has any other card. */
   used: string[]
+  /** Card ids shown in earlier games in this room: drawn again only once the rest of their pool is used. */
+  seenBefore: string[]
   skipsUsed: Record<string, number>
   /** voterId → true (засчитано) / false. */
   votes: Record<string, boolean>
@@ -250,15 +252,19 @@ export function createTruthOrDare(getCards: () => readonly TodCard[]): GameModul
     )
     const common = allowed.filter((c) => c.audience === 'all')
     const couples = allowed.filter((c) => c.audience === 'couples')
-    const fresh = (pool: TodCard[]) => pool.filter((c) => !s.used.includes(c.id))
     let pool: TodCard[]
     if (couples.length && (ctx.rng() < TOD_COUPLES_CHANCE || !common.length)) pool = couples
     else pool = common
     if (!pool.length) throw new GameError('Карточки этого типа закончились')
-    let options = fresh(pool)
+    const ids = new Set(pool.map((c) => c.id))
+    let options = pool.filter((c) => !s.used.includes(c.id) && !s.seenBefore.includes(c.id))
     if (!options.length) {
-      // Used up: start this pool over.
-      const ids = new Set(pool.map((c) => c.id))
+      // Everything here was shown in earlier games: those may come back, this game's cards still may not.
+      s.seenBefore = s.seenBefore.filter((id) => !ids.has(id))
+      options = pool.filter((c) => !s.used.includes(c.id))
+    }
+    if (!options.length) {
+      // A very long game used the whole pool: only now start it over.
       s.used = s.used.filter((id) => !ids.has(id))
       options = pool
     }
@@ -375,6 +381,7 @@ export function createTruthOrDare(getCards: () => readonly TodCard[]): GameModul
       card: null,
       penalty: null,
       used: [],
+      seenBefore: seenFrom(ctx.memory, getCards()),
       skipsUsed: {},
       votes: {},
       scores: {},
@@ -565,5 +572,14 @@ export function createTruthOrDare(getCards: () => readonly TodCard[]): GameModul
     nextDeadline: (state) => state.deadline,
     tick,
     onPlayerLeave,
+    remember: (state) => ({ seen: [...new Set([...state.seenBefore, ...state.used])] }),
   }
+}
+
+/** Card ids remembered from earlier games in the room (ignores anything malformed or no longer in the deck). */
+function seenFrom(memory: unknown, cards: readonly TodCard[]): string[] {
+  const seen = (memory as { seen?: unknown } | undefined)?.seen
+  if (!Array.isArray(seen)) return []
+  const ids = new Set(cards.map((c) => c.id))
+  return [...new Set(seen.filter((id): id is string => typeof id === 'string' && ids.has(id)))]
 }

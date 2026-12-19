@@ -24,6 +24,8 @@ export interface GameContext {
   rng: () => number
   /** Current time, ms since epoch. */
   now: number
+  /** At `init`: what this game's `remember` kept from earlier games in the same room (undefined at first). */
+  memory?: unknown
 }
 
 export class GameError extends Error {
@@ -80,6 +82,12 @@ export interface GameModule<State, Action, Config> extends GameMeta {
 
   /** Advance timed phases whose deadline has passed (ctx.now). */
   tick?(state: State, ctx: GameContext): State
+
+  /**
+   * Optional: what the room should carry into its next game of this kind (e.g. cards already shown),
+   * given the finished/abandoned state and the earlier memory. Handed back as `ctx.memory` at `init`.
+   */
+  remember?(state: State, memory: unknown): unknown
 
   /** A player left the room (left or was kicked) while the game was running. */
   onPlayerLeave?(state: State, playerId: string, ctx: GameContext): State

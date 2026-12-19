@@ -254,6 +254,35 @@ describe('drawing', () => {
     expect(drawn).toContain(s.card!.id)
   })
 
+  it('remembers shown cards for the next game in the room', () => {
+    let s = start({ rounds: 0 })
+    const first: string[] = []
+    for (let i = 0; i < 4; i++) {
+      s = choose(s, 'truth')
+      first.push(s.card!.id)
+      s = act(s, 'anna', { type: 'skip-turn' })
+    }
+    const memory = game.remember!(s, undefined)
+    expect((memory as { seen: string[] }).seen.sort()).toEqual([...first].sort())
+
+    // Next game: the 2 cards not shown last time come first, then old ones, never this game's twice.
+    let n = game.init(FOUR, config({ rounds: 0 }), ctx({ memory, rng: seeded(11) }))
+    const second: string[] = []
+    for (let i = 0; i < 6; i++) {
+      n = choose(n, 'truth')
+      second.push(n.card!.id)
+      n = act(n, 'anna', { type: 'skip-turn' })
+    }
+    expect(second.slice(0, 2).every((id) => !first.includes(id))).toBe(true)
+    expect(new Set(second).size).toBe(6)
+  })
+
+  it('ignores malformed or stale memory', () => {
+    const s = game.init(FOUR, config(), ctx({ memory: { seen: ['nope', 42, 't0'] } }))
+    expect(s.seenBefore).toEqual(['t0'])
+    expect(game.init(FOUR, config(), ctx({ memory: 'junk' })).seenBefore).toEqual([])
+  })
+
   it('a skip draws another card of the same type, without penalty', () => {
     let s = choose(start({ skips: 1 }), 'dare')
     const first = s.card!.id

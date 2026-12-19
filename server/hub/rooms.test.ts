@@ -157,3 +157,37 @@ describe('game hooks: timers and leaving (Мем-баттл)', () => {
     expect((rooms.view(room, boris.id).game as MemeBattleView).phase).not.toBe('pick')
   })
 })
+
+describe('game memory between games in a room (Правда или действие)', () => {
+  it('cards shown in one game are remembered for the next; switching games forgets them', () => {
+    let clock = 0
+    const mgr = new RoomManager(() => clock, () => 0.5)
+    const { room: r, player: anna } = mgr.create('truth-or-dare', 'Анна')
+    mgr.connect(r, anna, 's-a')
+    const { player: boris } = mgr.join(r.code, { name: 'Борис' })
+    mgr.connect(r, boris, 's-b')
+
+    const shown: string[] = []
+    const play = () => {
+      mgr.start(r, anna.id)
+      clock += 10_000
+      mgr.tick(r)
+      const s = r.state as { activeId: string; card: { id: string } | null }
+      mgr.action(r, s.activeId, { type: 'choose', choice: 'truth' })
+      return (r.state as { card: { id: string } }).card.id
+    }
+    shown.push(play())
+    mgr.toLobby(r, anna.id)
+    expect((r.memory as { seen: string[] }).seen).toEqual(shown)
+
+    // rng is constant here, so without the memory the same card would come up again.
+    shown.push(play())
+    expect(shown[1]).not.toBe(shown[0])
+    mgr.restart(r, anna.id)
+    expect((r.memory as { seen: string[] }).seen.sort()).toEqual([...shown].sort())
+
+    mgr.toLobby(r, anna.id)
+    mgr.selectGame(r, anna.id, 'codenames')
+    expect(r.memory).toBeUndefined()
+  })
+})
